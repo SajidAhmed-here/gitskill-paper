@@ -1,0 +1,12 @@
+label,copied,unique
+author_config,40.3,28.9
+secure_pipeline,8.1,3.8
+release_deploy,20.2,17.3
+verify_locally,6.5,11.4
+git_hooks,11.3,14.4
+monitor_ci,8.9,8.7
+fix_ci_failures,4.8,8.0
+gates_policy,29.0,27.6
+run_in_ci,23.4,11.4
+defer_to_ci,10.5,16.3
+restricts_agent,23.4,27.0

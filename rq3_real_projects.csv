@@ -1,0 +1,4 @@
+set,pairs,repos,in CI %,in repo config %,in neither %
+all repos with CI,8080.0,1757.0,39.6,65.2,34.8
+real code projects,7459.0,1576.0,40.6,66.9,33.1
+"real projects, 10+ stars",4147.0,985.0,47.6,74.4,25.6

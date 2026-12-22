@@ -1,0 +1,61 @@
+repo_full_name,path,tool,language,stars,n_repos,tools_ci
+gradio-app/gradio,.agents/skills/hf-gradio/SKILL.md,black,Python,43141,4,"['playwright', 'pytest']"
+calesthio/OpenMontage,.agents/skills/character-animation-qa/SKILL.md,playwright,Python,38928,12,[]
+calesthio/OpenMontage,.agents/skills/synthetic-screen-recording/SKILL.md,playwright,Python,38928,7,[]
+TriliumNext/Trilium,.claude/skills/ckeditor5-testing/SKILL.md,jest,TypeScript,36887,1,"['codecov', 'playwright', 'swift test', 'vitest']"
+swc-project/swc,.agents/skills/codspeed-optimize/SKILL.md,pytest,Rust,34254,1,"['cargo test', 'clippy', 'jest', 'mocha', 'rustfmt', 'shellcheck', 'tsc']"
+swc-project/swc,.agents/skills/codspeed-setup-harness/SKILL.md,go test,Rust,34254,3,"['cargo test', 'clippy', 'jest', 'mocha', 'rustfmt', 'shellcheck', 'tsc']"
+swc-project/swc,.agents/skills/codspeed-setup-harness/SKILL.md,vitest,Rust,34254,3,"['cargo test', 'clippy', 'jest', 'mocha', 'rustfmt', 'shellcheck', 'tsc']"
+swc-project/swc,.agents/skills/codspeed-optimize/SKILL.md,go test,Rust,34254,1,"['cargo test', 'clippy', 'jest', 'mocha', 'rustfmt', 'shellcheck', 'tsc']"
+swc-project/swc,.agents/skills/codspeed-setup-harness/SKILL.md,pytest,Rust,34254,3,"['cargo test', 'clippy', 'jest', 'mocha', 'rustfmt', 'shellcheck', 'tsc']"
+swc-project/swc,.agents/skills/codspeed-optimize/SKILL.md,vitest,Rust,34254,1,"['cargo test', 'clippy', 'jest', 'mocha', 'rustfmt', 'shellcheck', 'tsc']"
+carbon-language/carbon-lang,.agents/skills/code_style/SKILL.md,flake8,C++,33922,1,['prettier']
+carbon-language/carbon-lang,.agents/skills/code_style/SKILL.md,black,C++,33922,1,['prettier']
+nanocoai/nanoclaw,.claude/skills/add-rtk/SKILL.md,pytest,TypeScript,30261,6,"['bun test', 'tsc', 'vitest']"
+simstudioai/sim,.agents/skills/validate-trigger/SKILL.md,bun test,TypeScript,29120,2,"['codecov', 'pytest']"
+google-labs-code/design.md,.agents/skills/typed-service-contracts/SKILL.md,vitest,TypeScript,25953,18,[]
+google-labs-code/design.md,.agents/skills/typed-service-contracts/SKILL.md,jest,TypeScript,25953,18,[]
+dotnet/core,.github/skills/update-os-packages/SKILL.md,markdownlint,PowerShell,22009,3,['shellcheck']
+dotnet/core,.github/skills/update-release-graph/SKILL.md,markdownlint,PowerShell,22009,2,['shellcheck']
+dotnet/core,.github/skills/verify-releases/SKILL.md,markdownlint,PowerShell,22009,3,['shellcheck']
+dotnet/core,.github/skills/update-supported-os/SKILL.md,markdownlint,PowerShell,22009,3,['shellcheck']
+MaaAssistantArknights/MaaAssistantArknights,.cursor/skills/code-review-report/SKILL.md,rustfmt,C++,21898,2,"['dotnet test', 'pre-commit', 'prettier', 'swift test']"
+NVIDIA/NemoClaw,.agents/skills/nemoclaw-contributor-update-docs/SKILL.md,vitest,TypeScript,21796,2,"['cargo test', 'clippy', 'rustfmt']"
+NVIDIA/NemoClaw,.agents/skills/nemoclaw-contributor-create-pr/SKILL.md,vitest,TypeScript,21796,2,"['cargo test', 'clippy', 'rustfmt']"
+NVIDIA/NemoClaw,.agents/skills/nemoclaw-maintainer-refactor-docs/SKILL.md,vitest,TypeScript,21796,2,"['cargo test', 'clippy', 'rustfmt']"
+NVIDIA/NemoClaw,.agents/skills/nemoclaw-contributor-onboard-messaging-channel/SKILL.md,vitest,TypeScript,21796,2,"['cargo test', 'clippy', 'rustfmt']"
+desktop/desktop,.github/skills/testing/SKILL.md,jest,TypeScript,21677,3,"['playwright', 'prettier', 'shellcheck']"
+netbox-community/netbox,.claude/skills/run-tests/SKILL.md,pytest,Python,21099,1,"['eslint', 'ruff']"
+dotnet/roslyn,.github/skills/formatting-log/SKILL.md,dotnet test,C#,20547,4,[]
+JetBrains/intellij-community,.agents/skills/compare-python-typecheckers/SKILL.md,mypy,Java,20363,1,['maven/gradle test']
+JetBrains/intellij-community,.claude/skills/compare-python-typecheckers/SKILL.md,pyright,Java,20363,1,['maven/gradle test']
+JetBrains/intellij-community,.claude/skills/compare-python-typecheckers/SKILL.md,mypy,Java,20363,1,['maven/gradle test']
+JetBrains/intellij-community,.agents/skills/compare-python-typecheckers/SKILL.md,pyright,Java,20363,1,['maven/gradle test']
+JetBrains/intellij-community,.agents/skills/driver-ui-tests/SKILL.md,playwright,Java,20363,1,['maven/gradle test']
+JetBrains/intellij-community,.claude/skills/driver-ui-tests/SKILL.md,playwright,Java,20363,1,['maven/gradle test']
+ccusage/ccusage,.agents/skills/commit/SKILL.md,pre-commit,Rust,17193,2,[]
+formbricks/formbricks,.agents/skills/nextjs-docs/SKILL.md,cypress,TypeScript,12601,2,"['playwright', 'vitest']"
+nearai/ironclaw,.claude/skills/ironclaw-reborn-architecture-review/SKILL.md,pre-commit,Rust,12523,1,"['cargo test', 'clippy', 'codecov', 'playwright', 'pytest', 'rustfmt', 'shellcheck']"
+nearai/ironclaw,.claude/skills/ironclaw-reborn-skill-maintainer/SKILL.md,pre-commit,Rust,12523,1,"['cargo test', 'clippy', 'codecov', 'playwright', 'pytest', 'rustfmt', 'shellcheck']"
+redpanda-data/redpanda,.claude/skills/add-admin-v2-endpoint/SKILL.md,mypy,C++,12339,1,"['cargo test', 'clippy', 'codecov', 'go test', 'golangci-lint', 'ruff', 'rustfmt', 'shellcheck']"
+browseros-ai/BrowserOS,.claude/skills/writing-plans/SKILL.md,pytest,TypeScript,12210,1,"['biome', 'cargo test', 'ruff', 'shellcheck', 'unittest']"
+dataelement/bisheng,src/backend/.agents/skills/coding_guidelines/SKILL.md,black,TypeScript,11521,1,[]
+meshery/meshery,.claude/skills/command-creator/SKILL.md,pytest,TypeScript,11362,38,"['eslint', 'go test', 'golangci-lint', 'playwright', 'shellcheck', 'vitest']"
+meshery/meshery,.claude/skills/command-creator/SKILL.md,pyright,TypeScript,11362,38,"['eslint', 'go test', 'golangci-lint', 'playwright', 'shellcheck', 'vitest']"
+meshery/meshery,.claude/skills/iterate-pr/SKILL.md,codecov,TypeScript,11362,4,"['eslint', 'go test', 'golangci-lint', 'playwright', 'shellcheck', 'vitest']"
+meshery/meshery,.claude/skills/command-creator/SKILL.md,ruff,TypeScript,11362,38,"['eslint', 'go test', 'golangci-lint', 'playwright', 'shellcheck', 'vitest']"
+facebook/hermes,.claude/skills/binary-size-analysis/SKILL.md,prettier,JavaScript,11208,1,['maven/gradle test']
+openclaw/clawhub,.agents/skills/axiom-sre/SKILL.md,go test,TypeScript,9152,4,"['playwright', 'shellcheck', 'vitest']"
+tsparticles/tsparticles,.cursor/skills/nx-import/SKILL.md,maven/gradle test,TypeScript,8920,58,[]
+papermark/papermark,.agents/skills/agent-browser/SKILL.md,playwright,TypeScript,8803,13,[]
+papermark/papermark,.agents/skills/trigger-config/SKILL.md,playwright,TypeScript,8803,19,[]
+anyproto/anytype-ts,.claude/skills/typescript-code-review/SKILL.md,prettier,TypeScript,8413,2,[]
+anyproto/anytype-ts,.claude/skills/typescript-code-review/SKILL.md,jest,TypeScript,8413,2,[]
+anyproto/anytype-ts,.claude/skills/qa-engineer/SKILL.md,playwright,TypeScript,8413,2,[]
+MystenLabs/sui,.claude/skills/dual-replay/SKILL.md,pre-commit,Rust,7726,1,"['cargo test', 'clippy', 'codecov', 'prettier', 'pytest', 'rustfmt']"
+NVIDIA/OpenShell,.agents/skills/build-from-issue/SKILL.md,pre-commit,Rust,7721,1,[]
+NVIDIA/OpenShell,.agents/skills/tui-development/SKILL.md,rustfmt,Rust,7721,2,[]
+NVIDIA/OpenShell,.agents/skills/tui-development/SKILL.md,pre-commit,Rust,7721,2,[]
+NVIDIA/OpenShell,.agents/skills/fix-security-issue/SKILL.md,pre-commit,Rust,7721,2,[]
+NVIDIA/OpenShell,.agents/skills/create-github-pr/SKILL.md,pre-commit,Rust,7721,1,[]
+civitai/civitai,.claude/skills/component-preview/SKILL.md,black,TypeScript,7185,1,[]

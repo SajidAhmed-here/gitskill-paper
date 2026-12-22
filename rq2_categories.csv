@@ -1,0 +1,12 @@
+label,category,skills,pct,ci_low,ci_high
+author_config,Author or modify CI configuration,255,30.6,27.5,33.8
+gates_policy,Gates and merge policy,232,27.8,24.9,31.0
+restricts_agent,Restricts the agent (flag),221,26.5,23.6,29.6
+release_deploy,Release and deployment pipelines,148,17.7,15.3,20.5
+defer_to_ci,Divide work with CI,129,15.5,13.2,18.1
+git_hooks,Git hooks,116,13.9,11.7,16.4
+run_in_ci,Run a tool or agent inside CI,110,13.2,11.1,15.7
+verify_locally,Verify locally before pushing,89,10.7,8.8,13.0
+monitor_ci,Monitor CI after pushing,73,8.8,7.0,10.9
+fix_ci_failures,Diagnose and fix CI failures,63,7.6,5.9,9.5
+secure_pipeline,Secure the pipeline,37,4.4,3.2,6.1

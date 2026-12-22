@@ -1,0 +1,12 @@
+label,collection / other,project skill
+author_config,34.4,26.0
+secure_pipeline,4.4,4.5
+release_deploy,15.7,20.2
+verify_locally,8.4,13.4
+git_hooks,14.3,13.4
+monitor_ci,7.5,10.2
+fix_ci_failures,6.6,8.7
+gates_policy,28.0,27.6
+run_in_ci,13.2,13.1
+defer_to_ci,12.6,18.9
+restricts_agent,21.6,32.3

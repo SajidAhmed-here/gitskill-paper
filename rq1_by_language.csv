@@ -1,0 +1,9 @@
+language,ci_mention,ci_remote,ci_focus,occurrences
+,8.2,7.7,0.3,331171
+C#,13.9,13.4,0.7,49164
+HTML,9.6,8.9,0.4,350794
+JavaScript,11.2,10.7,0.3,264084
+Python,10.6,10.1,0.4,1657440
+Rust,14.6,13.7,0.6,56391
+Shell,14.6,13.4,0.5,175913
+TypeScript,11.3,10.8,0.4,592254

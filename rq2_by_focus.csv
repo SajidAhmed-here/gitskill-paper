@@ -1,0 +1,12 @@
+label,CI-focused,incidental
+author_config,58.9,28.5
+secure_pipeline,14.3,3.7
+release_deploy,23.2,17.4
+verify_locally,23.2,9.8
+git_hooks,14.3,13.9
+monitor_ci,12.5,8.5
+fix_ci_failures,26.8,6.2
+gates_policy,30.4,27.6
+run_in_ci,8.9,13.5
+defer_to_ci,19.6,15.2
+restricts_agent,25.0,26.6

@@ -1,0 +1,13 @@
+label,fleiss_kappa,unanimous_%,positive_%,items
+relevance,0.404,45.3,36.9,2880
+author_config,0.433,70.9,16.9,2880
+secure_pipeline,0.409,93.9,2.9,2880
+release_deploy,0.556,87.4,8.2,2880
+verify_locally,0.388,88.4,5.4,2880
+git_hooks,0.598,93.3,4.9,2880
+monitor_ci,0.314,87.3,5.2,2880
+fix_ci_failures,0.386,89.1,4.9,2880
+gates_policy,0.438,77.3,12.6,2880
+run_in_ci,0.115,72.5,9.1,2880
+defer_to_ci,0.092,56.9,15.2,2880
+restricts_agent,0.265,64.9,15.3,2880
