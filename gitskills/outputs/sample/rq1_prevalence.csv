@@ -1,0 +1,4 @@
+measure,n,share,ci_low,ci_high
+Mentions CI (hosted or local gates),1333,10.25,9.74,10.79
+Mentions hosted CI,1240,9.54,9.05,10.06
+CI-focused skill,52,0.4,0.31,0.52

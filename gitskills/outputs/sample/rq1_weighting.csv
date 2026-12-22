@@ -1,0 +1,4 @@
+measure,distinct contents,occurrences,repositories (has >= 1)
+ci_mention,10.25,10.46,13.75
+ci_remote,9.54,9.97,12.93
+ci_focus,0.4,0.54,0.86

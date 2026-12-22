@@ -1,0 +1,6 @@
+category,pairs,repos,in CI %,in repo config %,in neither %
+test,582.0,298.0,32.3,50.5,49.5
+lint,325.0,150.0,23.7,46.2,53.8
+type,75.0,47.0,22.7,54.7,45.3
+hook,67.0,55.0,4.5,35.8,64.2
+coverage,11.0,10.0,36.4,36.4,63.6

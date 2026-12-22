@@ -1,0 +1,61 @@
+repo_full_name,path,tool,language,stars,n_repos,tools_ci
+Chachamaru127/claude-code-harness,codex/.codex/skills/harness-work/SKILL.md,playwright,Shell,2979.0,1,"['go test', 'gofmt', 'shellcheck']"
+decebals/claude-code-java,.claude/skills/test-quality/SKILL.md,maven/gradle test,Shell,680.0,13,[]
+stacksjs/stacks,.claude/skills/stacks-design-soft/SKILL.md,black,TypeScript,620.0,4,['tsc']
+HoangNguyen0403/agent-skills-standard,.codex/skills/verify-work/SKILL.md,playwright,TypeScript,524.0,2,"['eslint', 'prettier']"
+HoangNguyen0403/agent-skills-standard,.agents/skills/common/common-pentest-methodology/SKILL.md,maven/gradle test,TypeScript,524.0,5,"['eslint', 'prettier']"
+HoangNguyen0403/agent-skills-standard,.codex/skills/common/common-pentest-methodology/SKILL.md,maven/gradle test,TypeScript,524.0,5,"['eslint', 'prettier']"
+involvex/youtube-music-cli,.kilocode/skills/webapp-testing/SKILL.md,playwright,TypeScript,370.0,23,[]
+involvex/youtube-music-cli,.agents/skills/webapp-testing/SKILL.md,playwright,TypeScript,370.0,23,[]
+involvex/youtube-music-cli,.claude/skills/webapp-testing/SKILL.md,playwright,TypeScript,370.0,23,[]
+rcarmo/agentbox,skel/.github/skills/go/SKILL.md,golangci-lint,Dockerfile,143.0,2,[]
+rcarmo/agentbox,skel/.github/skills/go/SKILL.md,go test,Dockerfile,143.0,2,[]
+rcarmo/agentbox,skel/.github/skills/go/SKILL.md,gofmt,Dockerfile,143.0,2,[]
+cohen-liel/hivemind,.claude/skills/gh-issues/SKILL.md,cargo test,Python,103.0,53,"['pytest', 'ruff']"
+Jahrome907/minecraft-agent-skills,.claude/skills/minecraft-world-generation/SKILL.md,biome,Shell,85.0,2,[]
+Jahrome907/minecraft-agent-skills,.codex/skills/minecraft-world-generation/SKILL.md,biome,Shell,85.0,2,[]
+Jahrome907/minecraft-agent-skills,.agents/skills/minecraft-world-generation/SKILL.md,biome,Shell,85.0,2,[]
+henryalouf/ruflow,.agents/skills/antigravity-awesome-skills/plugins/antigravity-awesome-skills/skills/bash-pro/SKILL.md,shellcheck,TypeScript,55.0,48,"['eslint', 'jest']"
+henryalouf/ruflow,.agents/skills/antigravity-awesome-skills/skills/bash-pro/SKILL.md,shellcheck,TypeScript,55.0,48,"['eslint', 'jest']"
+henryalouf/ruflow,.agents/skills/antigravity-awesome-skills/plugins/antigravity-awesome-skills-claude/skills/bash-pro/SKILL.md,shellcheck,TypeScript,55.0,48,"['eslint', 'jest']"
+All-The-Vibes/ATV-StarterKit,.github/skills/ce-work/SKILL.md,pytest,Go,46.0,1,"['go test', 'golangci-lint']"
+IsKenKenYa/1Panel-Client,.claude/skills/mobile-app-testing/SKILL.md,jest,Dart,33.0,7,['maven/gradle test']
+IsKenKenYa/1Panel-Client,.trae/skills/mobile-app-testing/SKILL.md,jest,Dart,33.0,7,['maven/gradle test']
+IsKenKenYa/1Panel-Client,.agents/skills/mobile-app-testing/SKILL.md,jest,Dart,33.0,7,['maven/gradle test']
+IsKenKenYa/1Panel-Client,.cursor/skills/mobile-app-testing/SKILL.md,jest,Dart,33.0,7,['maven/gradle test']
+loonghao/vx,.agents/skills/vx-commands/SKILL.md,tsc,Rust,32.0,2,"['cargo test', 'clippy', 'codecov', 'pre-commit', 'ruff', 'rustfmt']"
+Anhvu1107/all-agent-skill,.agent/skills/typescript-expert/SKILL.md,biome,Python,25.0,2,[]
+Anhvu1107/all-agent-skill,.agent/skills/typescript-expert/SKILL.md,vitest,Python,25.0,2,[]
+Anhvu1107/all-agent-skill,.agent/skills/lambdatest-agent-skills/SKILL.md,rspec,Python,25.0,1,[]
+Anhvu1107/all-agent-skill,.agent/skills/typescript-expert/SKILL.md,prettier,Python,25.0,2,[]
+Anhvu1107/all-agent-skill,.agent/skills/lambdatest-agent-skills/SKILL.md,phpunit,Python,25.0,1,[]
+Anhvu1107/all-agent-skill,.agent/skills/lambdatest-agent-skills/SKILL.md,playwright,Python,25.0,1,[]
+Anhvu1107/all-agent-skill,.agent/skills/lambdatest-agent-skills/SKILL.md,pytest,Python,25.0,1,[]
+Anhvu1107/all-agent-skill,.agent/skills/lambdatest-agent-skills/SKILL.md,mocha,Python,25.0,1,[]
+Anhvu1107/all-agent-skill,.agent/skills/lambdatest-agent-skills/SKILL.md,vitest,Python,25.0,1,[]
+Anhvu1107/all-agent-skill,.agent/skills/lambdatest-agent-skills/SKILL.md,jest,Python,25.0,1,[]
+Anhvu1107/all-agent-skill,.agent/skills/lambdatest-agent-skills/SKILL.md,maven/gradle test,Python,25.0,1,[]
+Anhvu1107/all-agent-skill,.agent/skills/lambdatest-agent-skills/SKILL.md,cypress,Python,25.0,1,[]
+Anhvu1107/all-agent-skill,.agent/skills/typescript-expert/SKILL.md,jest,Python,25.0,2,[]
+Anhvu1107/all-agent-skill,.agent/skills/typescript-expert/SKILL.md,eslint,Python,25.0,2,[]
+Anhvu1107/all-agent-skill,.agent/skills/python-testing-patterns/SKILL.md,pytest,Python,25.0,1,[]
+Anhvu1107/all-agent-skill,.agent/skills/typescript-expert/SKILL.md,tsc,Python,25.0,2,[]
+dirien/yet-another-agent-harness,.claude/skills/lint-fix/SKILL.md,markdownlint,Go,20.0,3,['go test']
+dirien/yet-another-agent-harness,.claude/skills/lint-fix/SKILL.md,jest,Go,20.0,3,['go test']
+dirien/yet-another-agent-harness,.claude/skills/lint-fix/SKILL.md,golangci-lint,Go,20.0,3,['go test']
+dirien/yet-another-agent-harness,.claude/skills/lint-fix/SKILL.md,ruff,Go,20.0,3,['go test']
+dirien/yet-another-agent-harness,.claude/skills/lint-fix/SKILL.md,dotnet test,Go,20.0,3,['go test']
+dirien/yet-another-agent-harness,.claude/skills/lint-fix/SKILL.md,prettier,Go,20.0,3,['go test']
+dirien/yet-another-agent-harness,.claude/skills/lint-fix/SKILL.md,cargo test,Go,20.0,3,['go test']
+dirien/yet-another-agent-harness,.claude/skills/lint-fix/SKILL.md,pytest,Go,20.0,3,['go test']
+dirien/yet-another-agent-harness,.claude/skills/lint-fix/SKILL.md,mypy,Go,20.0,3,['go test']
+dirien/yet-another-agent-harness,.claude/skills/lint-fix/SKILL.md,flake8,Go,20.0,3,['go test']
+dirien/yet-another-agent-harness,.claude/skills/lint-fix/SKILL.md,rustfmt,Go,20.0,3,['go test']
+dirien/yet-another-agent-harness,.claude/skills/lint-fix/SKILL.md,gofmt,Go,20.0,3,['go test']
+dirien/yet-another-agent-harness,.claude/skills/lint-fix/SKILL.md,eslint,Go,20.0,3,['go test']
+dirien/yet-another-agent-harness,.claude/skills/lint-fix/SKILL.md,clippy,Go,20.0,3,['go test']
+AMDResearch/omniprobe,.agents/skills/session-close/SKILL.md,pre-commit,C++,18.0,3,[]
+rzx007/nanobot-ts,.claude/skills/agent-browser/SKILL.md,playwright,TypeScript,14.0,1,[]
+rzx007/nanobot-ts,.agents/skills/agent-browser/SKILL.md,playwright,TypeScript,14.0,1,[]
+GiulSposito/r-claude-skills,.claude/skills/r-bayes/SKILL.md,black,R,12.0,1,[]
+gabrielmoreira/agent-skills-mirror,mirrors/repos/HoangNguyen0403@agent-skills-standard/.codex/skills/common/common-pentest-methodology/SKILL.md,maven/gradle test,Python,11.0,5,[]

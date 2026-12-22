@@ -1,0 +1,906 @@
+repo_full_name,status,snapshot,commit,has_ci,has_gha,n_ci_files,n_build_files,tools_ci,tools_repo
+AIA-11-HN-MIB/MIB-MockInterviewAIBot,ok,head,50ccfb29063bb6d64d049fc982ca53424d0ca3b1,0,0,0,2,,black|flake8|isort|mypy|pytest|ruff
+ArtemFilin1990/b24-catalog,ok,as_of,4007deb1ca03483c7775d951b541a65a91dcc051,1,1,3,0,,
+Anhvu1107/all-agent-skill,ok,as_of,0cacf68825598843c0ddc03bc36b14895a252f3f,1,1,2,0,,
+ARareUsername/tbats-dev,unavailable,,,0,0,0,0,,
+ACaccel/BotFleet,ok,as_of,971f923cc11c279968cfdee40a9781c12bd33c83,1,1,2,7,tsc|vitest,eslint|prettier|tsc|vitest
+17625398/doubao-ai-assistant-for-local-ollama,ok,as_of,22fb42ed87027d0f21898c57ebeb035373ea8008,1,1,2,23,eslint|prettier|tsc,biome|eslint|markdownlint|playwright|prettier|tsc|vitest
+AhmedHassaan-7OS/money_follow,ok,as_of,5aac075a289d602b054d21fb20a6e981d7a3318b,0,0,0,2,,maven/gradle test
+ArtMin96/soloist,ok,as_of,d732fdaa721dafe03fc148704db58ffe1d63d17c,1,1,4,12,cargo test|clippy|rustfmt,cargo test|clippy|rustfmt
+AndyHsuTW/everything-llm-workspace,ok,head,51c8b137f0d3890b6b8b578065928fe4f59af123,1,1,6,4,eslint|markdownlint,eslint|markdownlint|tsc
+1000do/Linked,ok,as_of,d9d4bc3338d81c45f719afb268dd5679f66c601c,0,0,0,5,,dotnet test
+BoardPandas/Pandamux,ok,as_of,07c2792e7b15e6738167823d1c5fe9ec50589aff,1,1,3,13,cargo test|rustfmt,cargo test|eslint|rustfmt|tsc|vitest
+BIGSHOL/ijw-Calander,ok,as_of,71d166c49557d2720f80dff8b0ee009b266b2f97,0,0,0,6,,eslint|jest|tsc|vitest
+AdaskoTheBeAsT/AdaskoTheBeAsT.Interop,ok,as_of,75c58c56115476ea1bc8b47a3a384b75e4ddeeeb,1,1,1,5,,pre-commit
+AMDResearch/omniprobe,ok,as_of,b3d89a826441f118e698340e7c2be1f22d18bdae,1,1,3,0,,
+All-The-Vibes/ATV-StarterKit,ok,as_of,69d45872587c8955abe8adfb91ef79831b3b1dba,1,1,3,2,go test|golangci-lint,go test|golangci-lint
+ArryoRuma/gunter,ok,as_of,dab8454773ad23588707b94c14ba69ff4283d199,1,1,1,7,,eslint|tsc|vitest
+AhmedMohammedSaad/gmyunity,ok,as_of,f4a43e35bbfbf57d5b7702e355a2131545367130,0,0,0,2,,maven/gradle test
+AMDResearch/kerneldb,ok,as_of,5bec9466755ce3ea65a031975503f3d33bda8189,1,1,1,1,pytest,pytest
+ATelbay/money_manager,ok,as_of,39f996ae2c14bc4336a95f495349d1b3e5500d1d,1,1,5,48,maven/gradle test,eslint|maven/gradle test|tsc
+AlexMobiCraft/FREESPORT,ok,as_of,8513e4b667168ce3030e61d3e11eaf37b1f8bcf6,1,1,9,10,black|codecov|eslint|flake8|mypy|playwright|prettier|pytest|tsc,black|codecov|eslint|flake8|isort|jest|mypy|playwright|pre-commit|prettier|pytest|tox|tsc|vitest
+AcpKit/acp-kit,ok,as_of,c29c49a375f10a09b703039f161229a83204f45a,1,1,3,11,,tsc|vitest
+ArryoRuma/TKs-Coffee-Ranker,ok,as_of,5c25dff52ac10803af18ee180a91a7b3e09ac954,1,1,1,3,,eslint|tsc
+2MuchC0ff33/dotfiles,ok,as_of,bb38206a69a9bd95d120328f52c85cefd668f214,0,0,0,1,,clippy
+Abdssamie/convex-ecom,ok,as_of,8f81368dc8bed5c3976563f7ede36333c2341043,1,1,2,11,,eslint|pre-commit|prettier|tsc|vitest
+AMDResearch/dh_comms,ok,as_of,0c8a3635d479c48db84ee639d2501c9f9266db60,0,0,0,0,,
+Blankenship-Daniel/ship-studios,ok,as_of,0ed6d3e78c1000056beaa0992338d5c44a868730,1,1,1,1,mypy|pytest|ruff,isort|mypy|pytest|ruff
+Ariel-B/fire,ok,as_of,db9ea6b56fcfacdecd328cc95c21903e0f9d513d,1,1,2,5,dotnet test|jest|playwright,dotnet test|jest|playwright|tsc
+Adamuuuu/medical_evaluation_system,ok,head,59f52a6a548c4ab95fbdc898dc6126d3ba6f1776,0,0,0,1,,
+7heHanS/doubles_plan,ok,head,1e09338074f75f62245e7bd269356157f8bbd0c3,1,1,1,0,,
+26zl/cybersec-toolkit,ok,as_of,b78cca947c337ff962e8979921d4d89b736e2faf,1,1,5,3,markdownlint|pytest|ruff|shellcheck,markdownlint|pytest|ruff|shellcheck
+Apartsalan/luxis,unavailable,,,0,0,0,0,,
+AlejandroFerp/EcoAdmin,ok,as_of,6771625d3bfb968d8231c4ee9d26bcee49ef2d6b,0,0,0,4,,maven/gradle test|playwright
+AJBcoding/claude-skill-eval,ok,head,887808517db576844842c8205d945f370032e88e,0,0,0,1,,mypy|pytest|ruff
+Assamir/ai-recruitment-helper,ok,as_of,49fb662722e43c8e5229a7893e8ff5befa8a5deb,1,1,3,7,,eslint|jest|playwright|pre-commit|prettier|tsc|vitest
+AntonioSantosBJPE/poker-preflop-trainer,ok,as_of,7cdc8a8449e7e2efee372027ed1dda3c6fa02e35,1,1,1,13,,eslint|jest|playwright|pre-commit|prettier|tsc|vitest
+AhmedOsman101/dotfiles,ok,as_of,878a2124985c95ed751a339609f01f1a9dcc4835,0,0,0,0,,
+AWolf81/memory-lane,ok,head,f1242dae1d1a5c7aec2bffc0610b6eb5b16767f9,1,1,1,7,codecov|pytest|ruff,codecov|eslint|pytest|ruff|tsc
+AIBiz-Automatyzacje/workspace-template-mobile,ok,as_of,4088711b2e2ebd6d6128cfb76805076febfe94ca,0,0,0,0,,
+ArtemioPadilla/agent-triforce,ok,as_of,ced3a7f9558d1ca4b8f06187fd80c8d6f4299716,0,0,0,2,,
+Atypical-Consulting/Koine,ok,as_of,144b2c43f9bce916347350d1a14cf8093840f248,1,1,8,44,cargo test|dotnet test|eslint|mypy|playwright|tsc|vitest,cargo test|dotnet test|eslint|maven/gradle test|mypy|playwright|tsc|vitest
+Automation-Test-VN/TS_PW_FBC,unavailable,,,0,0,0,0,,
+BishalN/flowcamp,ok,head,d6f6cffddec3fb9c5cb3017cd6e7ed7b9ce364c9,0,0,0,11,,tsc|vitest
+Calyflow/calyflow-app,unavailable,,,0,0,0,0,,
+Carloss616/seanime-extensions,ok,as_of,16c7eb9bf45afca606368683db056e3fcfb19b35,0,0,0,4,,biome|bun test|tsc
+BterceroIII/TickedApp,ok,as_of,32c4c137b704c27757400d542442b75589b17bda,0,0,0,7,,eslint|jest|prettier|tsc
+BIOGAIN/biogain.site,ok,as_of,4783b9a7201ecc61a31e5be444774f2f281b8480,1,1,1,4,,eslint|prettier|tsc
+COLDTURNIP/longhorn-workspace,ok,as_of,663f314c91257dac9cb410a293c423a3968038bb,0,0,0,0,,
+BoardPandas/claude-code-bootstrap,ok,as_of,5bc17b52e899bbd1447f9c6fb2a209dbf5c182ae,0,0,0,1,,
+BoardPandas/LL-G,ok,as_of,ddfd0bb5569683c0001d9dfba1eb46c7dc191d6c,0,0,0,0,,
+Chachamaru127/claude-code-harness,ok,as_of,98ef50ad6197a26ae386ace3fac2f7e0f5edee17,1,1,7,5,go test|gofmt|shellcheck,go test|gofmt|shellcheck|tsc|vitest
+BoardPandas/BP,ok,as_of,74842d801d5ab6898185d4f275fec563f41a9bf7,0,0,0,0,,
+Cld338/SingleNotion,ok,as_of,1256906052cf647ddb434d6d0ce93372c35317fb,0,0,0,2,,jest
+ByteDance-Seed/VeOmni,ok,as_of,2f8dec2fa0e09868a3d5c4ed9746651e7f756a44,1,1,15,5,pytest|ruff,isort|pre-commit|pytest|ruff
+ChilliCream/singapore-demo,ok,as_of,149b057b336ddb26d9b00de49b76b8664b0d8170,0,0,0,5,,eslint|tsc
+Chris-Graffagnino/creance,ok,as_of,75325d8e6c5d18c1be5a0a7c925b3b060730b610,1,1,1,0,,
+ConnectiveTCS/Gradient_Generator,ok,as_of,604882fb0949526ae97c313774db61ffb351fcc2,0,0,0,1,,
+ColinCee/homelab,ok,as_of,7c54e7bc8090fde4e61f534db8f3ca602cb1f3ad,1,1,4,1,,pytest|ruff
+CongDon1207/AGENTS.md,ok,as_of,40f34e65cc63e4e6bfe25b5cdcdd1e9c9df438e6,0,0,0,0,,
+Cannes2026EthGlobal/arccounting-cre-prod,ok,as_of,7cb22ac4c46d5dc1d3db0baf4a87dc5e8f9da529,0,0,0,2,,tsc
+Assamir/ai-toolkit,ok,as_of,b71b145d3e94af72472b8dfe0d62e2499c490593,1,1,1,1,,
+CodySwannGT/lisa,ok,as_of,47a29eb95296fce3e6d44915f973f5182962e17b,1,1,42,42,cypress|eslint|jest|playwright|rspec|rubocop|shellcheck|vitest,cypress|eslint|jest|playwright|pre-commit|prettier|rspec|rubocop|shellcheck|tsc|vitest
+Cognitivemesh/pyarnes,ok,as_of,b99ea848de6c0209ed49183bc42c8f12cfb394b5,1,1,3,6,,flake8|isort|pylint|pytest|ruff
+DDS-Solutions/AI-TadPole-OS,ok,head_fallback,bd5608a48c2337e053a3f2622caa8724c9d738db,1,1,5,15,cargo test|clippy|eslint|ruff|rustfmt|vitest,biome|cargo test|clippy|eslint|jest|maven/gradle test|playwright|ruff|rustfmt|tsc|vitest
+DargonLee/skill-switch,ok,as_of,f297e3e3ff850107ac04bf3a0fdbb4705a2d2197,1,1,3,7,clippy|rustfmt|tsc,cargo test|clippy|eslint|prettier|rustfmt|tsc
+Cod-e-Codes/ion-lang,ok,as_of,3c6892bbfc33c1c0d3c6bd21a357ca963017b94a,1,1,1,3,cargo test|clippy|rustfmt,cargo test|clippy|rustfmt|tsc
+Cairnstew/nixos-config,ok,as_of,cd424e33264fcdc7d65ccfaabdd5502463b7693b,1,1,14,4,shellcheck,cargo test|isort|mypy|pytest|ruff|shellcheck
+Desgue/landscaper,ok,as_of,7656177a7414e56224fa0393d3275abec597d1a4,1,1,1,10,golangci-lint,eslint|go test|gofmt|golangci-lint|pre-commit|tsc|vitest
+Diegobevilacqua/movie-ranker,ok,as_of,b17f594613373148872d1c938080649665f4ed53,0,0,0,3,,pytest|tsc|vitest
+DevOficinaBrasil/backend-promotor,unavailable,,,0,0,0,0,,
+DishaAnand/FocusNest,ok,head,9570b3ae7feb3f9a04fe72f58823995c1d871868,1,1,2,8,,eslint|jest|maven/gradle test|prettier|tsc
+BaGyun0107/harness-starterkit,ok,as_of,feab8e94ec7154e04899dad1659a993082fc1a24,1,1,5,0,,
+ConnerBabb/Instapermit,ok,head,7b145acdf95f22c89566094c726d40f775f65260,1,1,1,3,pytest|ruff,pytest|ruff
+CoralShades/CurryDash-Central-Hub,ok,head,1a3d06f302f525d13834910d132b001f7110c0bb,1,1,4,6,tsc,eslint|jest|playwright|prettier|tsc|vitest
+Dokhacgiakhoa/Agent-Skills-4-Vibe-Coding-Website,ok,as_of,1f2d8f94c17a407bcf9cc7ddd635224c83dba900,0,0,0,3,,eslint|tsc
+CoralShades/acm-ai,ok,as_of,1ca81b0a7de199942400f965edd4d7544077ac5d,1,1,14,13,codecov|playwright|pytest|ruff,black|codecov|eslint|isort|mypy|playwright|pre-commit|pytest|ruff|tsc|vitest
+Congtrinhh/sholy-be,ok,as_of,15adb995e7c606ca8c30f86dfe5aa0a7134135d3,1,1,1,1,,
+Ditto190/crispy-nextjs-turborepo-monorepo,ok,as_of,8d9ff1a91bea422fbaa9f8f3c9204385b90cf9bb,1,1,2,21,,eslint|prettier|tsc
+DumbGQL/dumbql,ok,as_of,5738819631b81f7c150e6cca40917911e47ddc46,1,1,2,21,codecov|vitest,codecov|eslint|jest|pre-commit|prettier|tsc|vitest
+EricJamesCrow/smartpockets,ok,as_of,f93171df5014837a9299ae966283362671d7b92e,1,1,4,20,playwright|vitest,playwright|prettier|tsc|vitest
+DiegoNogueiraDev/agf,ok,head_fallback,ad760e973d49fecf590bac6e6b5da99aefa32edf,1,1,8,13,,eslint|go test|jest|pre-commit|prettier|tsc|vitest
+Emmanuelkwaa/NetRockTemplate,ok,head_fallback,9c3f9ad05cbe2c5ee0f0abb1332115648d59e70f,0,0,0,3,,eslint|prettier|tsc|vitest
+Dongyang-Mirae-University-software/SilverBridgeBe,ok,as_of,9c902dcbee11860b08da351c03a7084329514f2b,1,1,1,1,,maven/gradle test
+EmeaAppGbb/spec2cloud-microhack-greenfield,unavailable,,,0,0,0,0,,
+CodySwannGT/nestjsstarter,ok,as_of,e6f86e515a66e8911841df5245f9352cb15998fc,1,1,12,17,,eslint|jest|pre-commit|prettier|shellcheck|tsc|vitest
+DevOficinaBrasil/frontend-promotor,unavailable,,,0,0,0,0,,
+Dirty13itch/kaizen,unavailable,,,0,0,0,0,,
+DNYoussef/ai-chrome-extension,ok,head,a6c374009d5e0bb8650549060dfad84bfbe75293,0,0,0,2,,eslint|jest|playwright|tsc
+DABO-ERP/gestion-ERP,unavailable,,,0,0,0,0,,
+EPW80/studioFlow,ok,as_of,454387756ca383b94aaee85d8e14dc3491936724,1,1,1,3,rspec|rubocop,rspec|rubocop
+Eshajha19/Algo-Infinity-Verse,ok,as_of,31164f6d0ba8b9bbbda67e51e22acfc26fdc854a,1,1,11,5,jest|playwright,eslint|jest|playwright|pre-commit|prettier
+FlufflesTO/KFS,ok,as_of,2eec956257508a98234c09cb97a1dee1faaf46ef,1,1,7,8,black|playwright,black|eslint|playwright|pre-commit|tsc|vitest
+DocGerd/hangarfit,ok,as_of,3f0edb702631bdddc6be5194c1e6727e1e0b86a3,1,1,8,10,codecov|eslint|mypy|pytest|ruff|tsc,codecov|eslint|mypy|pre-commit|pytest|ruff|tsc
+FRONT-END-BOOTCAMP-PLUS-4/gamechu,ok,as_of,83f514cfcf9d8b4189cb184521927fdd68bdaf07,1,1,2,9,,eslint|jest|playwright|pre-commit|prettier|tsc|vitest
+Fandhe-AI/template-frontend-react_router,ok,as_of,0fe31d99e92005649d01bf36508f7afbc646921e,1,1,3,16,biome|playwright|vitest,biome|playwright|pre-commit|tsc|vitest
+FuZoe/PD-Hunter,ok,as_of,a9d3730c73a0e8fce32ddd7ada3061654d4431ec,1,1,3,5,go test|gofmt|pytest|tsc,eslint|go test|gofmt|pytest|tsc
+Florian-Rth/schulz-doener-control,ok,as_of,865484f003e31a75250425a836b0ec1e4d484f9f,0,0,0,3,,biome|jest|tsc|vitest
+FISCFED9/CLI,ok,as_of,dc5c68e06bbbffb3a2ddd72a79e277b71b02b0e9,0,0,0,4,,
+FlukeSupakorn/klin-app,ok,as_of,528e1c2049a2213185b8e237d6dd9ae7351efa43,1,1,2,6,,bun test|cargo test|tsc
+Gabrimeireles/Pricely,ok,as_of,5dce7a312bc28920998492cb61eb30a8296ebfe9,1,1,5,9,playwright,eslint|jest|maven/gradle test|playwright|prettier|tsc|vitest
+FangYang970206/GraphQueryEngineTrae,ok,as_of,48bdda14aa1c3affc04fb6eeebd5efdaeac71ba8,0,0,0,5,,maven/gradle test
+FritzAndFriends/BlazorWebFormsComponents,ok,as_of,31547586b224ebbfa0902adce4d1c225fb70f24d,1,1,20,24,dotnet test|go test|maven/gradle test|playwright|pytest,dotnet test|go test|maven/gradle test|playwright|pytest
+Exploring-To-See/Sprint-Society,ok,as_of,39ee871a03c2c33261ef82c5f5426ed42845acd8,1,1,1,9,tsc,tsc|vitest
+EvilBit-Labs/DaemonEye,ok,as_of,d3fec6741d61d17514447848305599a1484fb35b,1,1,9,10,cargo test|clippy|codecov|rustfmt,cargo test|clippy|codecov|markdownlint|pre-commit|prettier|rustfmt|shellcheck
+Fivents/one-id,ok,as_of,28880fb034799534a49d896158c4d887be4caa73,0,0,0,7,,eslint|maven/gradle test|pre-commit|prettier|tsc
+HR-AR/Project-Conductor,ok,as_of,a1987184848cb9ed8b96f0a7189b4538e391e7b8,1,1,3,4,tsc,eslint|jest|tsc
+FormoSeanIap/formoseaniap-platform,ok,as_of,a07b5a7e0bcaa8f955395fd22238ceee16171ae2,1,1,6,0,,
+GoosLab/moai-rank,ok,head,0f4b8758ede8b4d47f6fceeba87d056acf5c6ae1,0,0,0,6,,biome|tsc
+HassanAhmed2Ha/AgriTech-AI-Real-Time-Crop-Disease-Segmentation-Platform,ok,as_of,1053e9ca5e1309c3bfef98ea484628e887b58dbf,0,0,0,2,,maven/gradle test
+HoangNguyen0403/agent-skills-standard,ok,as_of,69cefd75ab9c20498346e617baa8429899fd90f5,1,1,5,15,eslint|prettier,eslint|jest|pre-commit|prettier|tsc|vitest
+Hollow468/dotfile,ok,as_of,ff95b2e077fc59f536c88fbaa180a7e712ba371f,0,0,0,0,,
+Hyperxq/modular-frontend-architecture,ok,as_of,9038b073ee7c81288888ed515e3b14e80de602b5,1,1,4,9,playwright,biome|jest|playwright|pre-commit|tsc
+I7T5/Edmund,ok,as_of,479acb9cecaacfc3f5187b8774643901e8702219,1,1,2,0,swift test,swift test
+Industrial/id_effect,ok,as_of,0bcb85b30f509e7beecbce52146a12f741b87c86,1,1,5,28,biome|cargo test|clippy|codecov|rustfmt,biome|cargo test|clippy|codecov|pre-commit|rustfmt
+Innei/Kagura,ok,as_of,26eb50e6d240829a98efbad5d8e61596dc738fd6,1,1,1,17,,eslint|pre-commit|prettier|tsc|vitest
+Guillemdb/structural_exhaustion,ok,as_of,784fcbfe46ec5d7527b6874604945ccb269777e1,0,0,0,4,,jest|pytest|tsc|vitest
+Franck-Fernandez-pro/inout,ok,as_of,1411e39d81d3a45f5e669792d88f395f53dbd8b0,1,1,1,4,,eslint|jest|prettier|tsc
+GregorStocks/ramekin,ok,as_of,bc3b58c990f6abd92b79551596f2118cd8e78a7c,1,1,2,15,clippy|playwright|swift test,cargo test|clippy|flake8|isort|playwright|prettier|pytest|ruff|rustfmt|swift test|tsc|vitest
+GiulSposito/r-claude-skills,ok,as_of,cd599e6ae286f559ad5de88ffeb57f68573d23fc,1,1,1,0,,
+Haseeb243/DeTrust,ok,as_of,ba783711908ff61679f09345f7e540f4f580ef71,0,0,0,17,,eslint|jest|mocha|playwright|prettier|tsc
+GaitanS/AI-Mancare,ok,as_of,8256d26e842a60d480611ade1d5f248cc0f48fc4,1,1,1,3,codecov|eslint|tsc,codecov|eslint|jest|tsc
+IsKenKenYa/Commory,ok,as_of,4fa2e3a1e1eb70ed99dfb327f02c42ccb5ce2164,1,1,1,7,go test|gofmt,eslint|go test|gofmt|maven/gradle test|prettier|tsc
+J-StaR-Films-Studios/VibeCode-Protocol-Suite,ok,as_of,876616f37f0431f07ab466087e0c0a997c39c62a,0,0,0,6,,eslint|playwright|tsc
+FelipeMel0/gymtrack-app,ok,as_of,f8c4a83a24e40d89488357373fc361a892fc07f3,0,0,0,4,,eslint|maven/gradle test|tsc
+Gepardec/example-jakarta-ee-primefaces,ok,head,ddc0bdd4225dea63e3771cad2b314a3965b7d12e,0,0,0,1,,maven/gradle test
+Jeeva0104/connector-service-mini,ok,as_of,1b7fea412de5eb89382ef3312e1081fec6d52aac,0,0,0,10,,cargo test
+JGabrielGlez/NegocIA_V2,unavailable,,,0,0,0,0,,
+HamiltonLeiva/colorimetria_y_psicologia_del_color,ok,head,41f42a316087b908d9a8a222f33b3ccd2ad24a6a,0,0,0,1,,vitest
+Jahrome907/minecraft-agent-skills,ok,as_of,82c38979adcbf6244c4ee835e26c3460ea1f97e4,1,1,1,1,,markdownlint
+KevinBean/emptyos,ok,head_fallback,b38894aeb2f9a9bbba1abfadc575842667fdd48c,1,1,5,5,playwright|pytest|ruff,flake8|isort|playwright|pytest|ruff
+JStaRFilms/Takomi_Code,ok,head_fallback,7682bc1a14793d9b1613ee6f6e0173b46b279629,0,0,0,6,,
+Jasrags/ShadowMaster,ok,as_of,9657a180de9698f24190d80259acd983b07ce169,1,1,4,8,,eslint|jest|playwright|pre-commit|prettier|tsc|vitest
+HadryanSilva/agro-manager,ok,as_of,55cdac0443587656643b883a134c0bbcf235c9a9,1,1,2,1,maven/gradle test,maven/gradle test
+KhanhLanBui03/aura-elite-residence,ok,as_of,8ffe7961f2e3aa36dc81787aa46e94c6d8bcb7c3,0,0,0,1,,
+KyleMit/Splotch,ok,as_of,ebeb6c7358e58dbabbf09c6726910d04fb1233fb,1,1,4,10,maven/gradle test|playwright,black|eslint|maven/gradle test|playwright|prettier|swift test|tsc|vitest
+JocysCom/FocusLogger,ok,as_of,b32c096aeb81ea4ce3761d72055574ea56c12bbf,0,0,0,2,,dotnet test
+JrG-One/AIML-Systems-App,ok,as_of,ed80838e3356a429709c8b0fc2adf65b7753b59f,0,0,0,4,,eslint|maven/gradle test|mocha
+LinusConradM/feeding_america,ok,as_of,1ded8b28da408bb2b153c0d3f395d36323d4b756,1,1,1,2,pytest,pytest
+JNTMTMTM/eIsland,ok,as_of,06cf043539081f18f5b0d4d27e586624221e8908,1,1,12,44,jest|vitest,eslint|jest|tsc|vitest
+IsKenKenYa/1Panel-Client,ok,as_of,74cf0ac84f3378a5940d724ed25a87768ff946ee,1,1,8,4,maven/gradle test,maven/gradle test
+LarsLaskowski/F1-Telemetry,ok,as_of,183d82be773439547475828a60752b1be19f36ab,1,1,3,18,dotnet test,dotnet test|tsc
+MTTLoan/ai-qa-training,ok,as_of,0956e95448dbe8da5db8c0fb5545d24620f8f159,1,1,1,9,playwright,eslint|playwright|pre-commit|tsc
+JocysCom/SslScanner,ok,as_of,43690a57b353b1119202421364b0040d120abe74,0,0,0,1,,
+MalikAza/powadb,ok,as_of,66c1d76b62a433ac5c6a473fbca9117310d8104b,1,1,2,7,biome|cargo test|clippy|codecov|rustfmt|tsc|vitest,biome|cargo test|clippy|codecov|rustfmt|tsc|vitest
+KuschiKuschbert/prepflow-web,unavailable,,,0,0,0,0,,
+MacPhobos/research-mind,ok,head,98e207139c024766065bafc92dfaa889983ae3d6,0,0,0,1,,black|mypy|pytest|ruff
+Mikecranesync/factorylm,unavailable,,,0,0,0,0,,
+Lucas23-IECI/PlantillaWeb,ok,head,f510df9618e86377acf52ef6fea6ee14d2d5dab9,0,0,0,1,,
+Harmeet10000/ScaleForge-v2,ok,as_of,925727cd2c972ddfba0d74582ff63cb8bd4f1819,1,1,10,8,bun test|codecov|tsc,bun test|codecov|playwright|pre-commit|tsc
+Marciopachecolab/IntegragalFuncional,ok,as_of,93ef45ae4a9c1df58b2dcd75a8350089f2dd2b8e,0,0,0,3,,pytest
+Lbstrydom/claude-engineering-skills,ok,as_of,9dea8666f5f32b09e82d1208f4ab9c9271e03f37,1,1,7,1,,playwright
+Moronisauner/dois,ok,as_of,3c74c07eef8028f02401bac9298ac1ee851e8eb3,0,0,0,1,,go test
+Marktuay/blokon,ok,as_of,d97d8dcca0d8cd3fc9e78624093bfb8851727b41,0,0,0,3,,eslint|tsc
+MikeCheng1208/BattleTree,ok,as_of,c1fa3384fe6bc7f3d085f25268b457f52e5f737a,1,1,1,1,,
+Melvynx/saveit.now,ok,as_of,ad941bed039578006173c1b8553d91ae5d49ce27,1,1,4,27,playwright|tsc|vitest,eslint|jest|playwright|prettier|tsc|vitest
+JANJ-DEV/horas_adicionales,ok,as_of,a8b56b4f9439941ec0c95a9c109b6571525346f4,1,1,1,7,,eslint|jest|prettier|tsc|vitest
+LeszekDNV/PlanDeck2,ok,as_of,22432d640d0b8ce5ba8eb6e3cac2506c4ccab4be,1,1,1,0,,
+KASPER94/42_Project,ok,as_of,ade2d77443ccfd0a56505ff3fc8e364f0755fbd3,0,0,0,6,,cargo test|flake8|maven/gradle test|pytest
+Mjvolk3/torchcell,ok,as_of,010570eeab2699956b7c14aff54c35ec603c60ac,1,1,7,6,black|codecov|isort|mypy|pytest|ruff,black|codecov|flake8|isort|markdownlint|mypy|pre-commit|pyright|pytest|ruff
+Mutfak-Yazilimevi/.github,ok,as_of,99ae40f41155c5229863a43b75bf2b3ee44caf2f,0,0,0,0,,
+Nate-Vish/Auto-Mates,ok,as_of,4478b2fde4606f55255954eebb62f86652bf59a9,0,0,0,0,,
+NNTin/tinytinkerer,ok,as_of,1a896684c40462bd3baa1a111ff1b7aa2b799dc7,1,1,9,26,playwright|prettier|vitest,eslint|jest|playwright|pre-commit|prettier|tsc|vitest
+MrSuttonmann/flightjar,ok,as_of,5305471f6e3d6e6d0bd5b9f60c1813cd53858d17,1,1,1,4,dotnet test|playwright,dotnet test|playwright|tsc
+NarakCODE/hilos-clone,unavailable,,,0,0,0,0,,
+NaviAndrei/PromptLibrary,ok,as_of,3ca29c83e0b585f68daaffcb85204a221cff2bf6,1,1,1,5,eslint|tsc,eslint|tsc
+MohamedAatef12/Trigo,unavailable,,,0,0,0,0,,
+NitzanSelwyn/MomentumTrackerAdmin,ok,head,0680ade8cb52a1a421418c241a90fad895dcb4c3,0,0,0,2,,tsc
+Nabeelato/xpm_job_tracker,ok,as_of,c1b87f7ca9cde089c1374c0e4f0c9a587ec35335,0,0,0,2,,tsc
+Mikeys-Tech-Lab/poc,ok,as_of,295a3ee5f43c8f0ac329ae824a061004ac264e5f,1,1,12,9,playwright,biome|playwright|tsc|vitest
+Nishant-Adobe/abbvie-eds-poc,ok,as_of,6450e06c397764522797e3e29b1aa06298c277a4,1,1,6,2,,eslint
+Mredul20/NIhongood,ok,as_of,90150efb2735f9c6f8aa334d1ef856bc98f4e15c,0,0,0,3,,eslint|tsc
+Ojin13/PV260-Notino-Team-4,ok,as_of,39ee8c89451e21d1899efca31009a3f8861f13ca,1,1,1,10,,dotnet test
+Om-Varma12/405-Found-MGM-Hackathon,ok,head,a74cbb5e7212ef4134612c8c81550b9a4a02cdf4,0,0,0,8,,eslint|tsc
+Mongolfier/wish,ok,as_of,e7d2e8cbf4caf6493e3179204bf510e5ea6132d9,1,1,2,19,,eslint|jest|playwright|prettier|pytest|tsc|vitest
+Oskarovsky/Sprinter,ok,as_of,85b79d64f1179f2bfcbafee899fe1fe498918d6c,1,1,2,8,,eslint|playwright|pre-commit|prettier|tsc|vitest
+NG-ZORRO/ng-zorro-antd,ok,as_of,fd0a22ce174188418fe2a420eb668158f1ceba48,1,1,2,16,codecov,codecov|eslint|playwright|pre-commit|prettier|tsc|vitest
+Nimblesite/SharpLsp,ok,as_of,d7c3dad4403e8c5b044a99b53bbd606d9b49d7f3,1,1,5,15,clippy|prettier|rustfmt,cargo test|clippy|dotnet test|eslint|maven/gradle test|mocha|playwright|prettier|rustfmt|tsc
+NicoCroce/gestDoc,unavailable,,,0,0,0,0,,
+OiAnthony/dotfiles,ok,as_of,f8363ffdea9a24332a81277083931f5904528c18,0,0,0,1,,shellcheck
+PaulSenon/PROJ-1203-ai-monorepo,ok,head,ece1a2c249e23a530f85119988b82a6e15f784d4,0,0,0,19,,biome|tsc
+PeterBooker/veloria,ok,as_of,6e9dea6a3c95761941900a646841b7c9f8a2b8f3,1,1,3,3,go test|golangci-lint,go test|golangci-lint
+NitzanSelwyn/MomentumTrackerApp,ok,head,6c3ae3e9e04c507b2b018dc5b9402c37ef8abfbe,0,0,0,2,,tsc
+Pollux12/gmod-glua-ls,ok,as_of,8ec7026a31273a46fe3ce5cd9b3e8f945ee6c073,1,1,4,16,cargo test|clippy|rustfmt,cargo test|clippy|pre-commit|rustfmt
+PaulACoroneos/learn_greek,ok,as_of,3064090e45c62912d325a0173dd35f0803db7a34,1,1,4,5,pytest|ruff,eslint|jest|prettier|pytest|ruff|tsc|vitest
+P4rzi/PROT-RISK,ok,head,8888a64f5709e560ce9dc3f73cf6d4796f3c8045,0,0,0,2,,tsc
+Qureshi-1/Backport-io,ok,as_of,7b6670a17e180926efd9755b70845f2a67e955bc,1,1,4,10,pytest|ruff,eslint|pytest|ruff|tsc
+LanternOps/breeze,ok,as_of,9b92c88c8b3c4012b02dc5ca960ec5f525cee2e9,1,1,12,58,eslint|go test|playwright|pre-commit|shellcheck|tsc|vitest,eslint|go test|golangci-lint|jest|playwright|pre-commit|shellcheck|tsc|vitest
+OGismatulin/zeroclaw-source,ok,as_of,1f8ab7bc2802e15233fdf666425582aad477df90,1,1,26,37,cargo test|clippy|rustfmt|tsc,cargo test|clippy|rustfmt|tsc
+Raiii14/oms-baked-by-iyah,unavailable,,,0,0,0,0,,
+Nanan-Holdings/VIZA-monorepo,ok,as_of,7cd4d5d0a53535bd641317217f5c49515de05bb9,1,1,13,25,playwright,biome|eslint|jest|playwright|tsc|vitest
+RahmanBhuiyan/monthly-budget-planning-rd,ok,as_of,9f9fbad65cf6689342d1476419055708a560a424,0,0,0,1,,jest
+Pawan1516/the-tuurf,ok,as_of,df4fb72baeceff54a103ac4d27a133ac6b00396d,1,1,1,7,,eslint|jest|prettier|tsc|vitest
+PaddlePaddle/docs,ok,as_of,76c4f5c70ac34206d0aa44f518ca9a40dbd79019,1,1,6,2,,flake8|isort|pre-commit|pylint|ruff
+Rizkymema/Portofolio-Rizky-Mema,ok,as_of,f51f865b05645028256530646c1d394609c09830,0,0,0,2,,tsc
+Pipelex/pipelex,ok,as_of,e63a7784b2486a879ba9ea37252e5136c98053b9,1,1,18,2,mypy|pyright|pytest|ruff,isort|mypy|pylint|pyright|pytest|ruff
+SARAMALI15792/AINativeBook,ok,head,94973a9aaeaaef016f0e10b173b55adb208c0315,1,1,4,8,,black|eslint|flake8|isort|jest|mypy|playwright|pre-commit|prettier|pytest|ruff|tsc|vitest
+RonHouben/wavecraft,ok,head,aafb76ebec6c478d521f7837f61f7f4ba8f1d5c2,1,1,5,12,cargo test|clippy|eslint|prettier|rustfmt,cargo test|clippy|eslint|jest|playwright|prettier|rustfmt|tsc|vitest
+S7R1D3R/claude-starter,ok,head,24960da45f42bff29871c5134d6c85db552a188c,1,1,3,6,,black|cargo test|clippy|eslint|flake8|isort|jest|markdownlint|mypy|pre-commit|prettier|pylint|pytest|tsc
+SandRiseStudio/amprealize-enterprise,unavailable,,,0,0,0,0,,
+RevealUIStudio/revcon,ok,as_of,e7538f2d9676d98fe39f041ef4f525e807756172,1,1,6,0,shellcheck,shellcheck
+NemuKei/market-stats-viewer,ok,as_of,5e514db2e8e12bfc3ffc4d59888dfd78afe751dd,1,1,8,1,pytest,pytest|ruff
+Rpeng666/family-organizer-all-in-one,ok,as_of,ad801e5cb66f1218538e6d5b44ceeee189b121a4,0,0,0,10,,eslint|jest|playwright|tsc|vitest
+SandRiseStudio/amprealize,unavailable,,,0,0,0,0,,
+Quenetiq/quenetiq,ok,as_of,5738819631b81f7c150e6cca40917911e47ddc46,1,1,2,21,codecov|vitest,codecov|eslint|jest|pre-commit|prettier|tsc|vitest
+SiangYu-Sie/Little_Helper,ok,as_of,175b19bf9f9989d866cfafedad65e1646fa01702,0,0,0,2,,
+Pressingly/foss-sso-e2e,ok,as_of,0daaca363b813f368833524c684ac6e7d764c082,1,1,10,6,playwright|tsc,playwright|pre-commit|pytest|tsc
+SocketDev/meander,unavailable,,,0,0,0,0,,
+Sajinthan/rn-boilerplate,unavailable,,,0,0,0,0,,
+PAIPalooza/chicommerce,ok,head,43d70efcccb7f17f660e41d09840ea2961d3abf3,0,0,0,2,,black|isort|mypy|pytest
+ShubhamX-AI/ai_website_frontend,ok,as_of,2c67c9b8ccd5962d20bc7faa96be79cd7e08d048,0,0,0,3,,eslint|tsc
+Sillot/StreamThenOwn,ok,as_of,25a507c0918c97283f19951e4d4c56eb7e4d13d7,1,1,3,6,eslint|prettier,eslint|prettier|tsc|vitest
+Rieki777/ReGenCivics.Earth,ok,as_of,17da9b29b30ff0362ed917143003757572cab20c,1,1,3,11,tsc,eslint|jest|playwright|prettier|tsc|vitest
+ShaharMS/ClientManager,ok,as_of,a499a7cd1b5cd7fd59003497df03e93ebaab0d35,1,1,1,5,,
+T-Klug/aws-cur-report-generator,ok,head,005205d406d14dea19f93be7f666f8843c298140,1,1,1,1,black|codecov|pytest|ruff,black|codecov|pytest|ruff
+ShubhamManachekar/GeoSupply,ok,as_of,f60bda457ecc05a84ee9b728a42be1b0c3d4547e,0,0,0,4,,mypy|pytest|ruff
+RevealUIStudio/revealui,ok,as_of,9b6817f80e33b9e12dc2cc8503bf23bbe472532c,1,1,23,101,biome|playwright|vitest,biome|codecov|jest|playwright|pre-commit|tsc|vitest
+RonShih/social-media-bot,ok,as_of,d1d61e9fb13f4ee5dc9ca013c079641b6a2ab427,0,0,0,1,,playwright
+SpartanzWarrior47/KratosQA-Architect,ok,as_of,62017a60793c2bde09e51f112a7fdac7dcbb222d,1,1,8,1,maven/gradle test|playwright,maven/gradle test|playwright
+Shamrock2245/shamrock-trading-bot,ok,as_of,fcc7d765a4885bf8cdd94f568033c4efffb3c55f,1,1,1,3,pytest,pytest
+Thanhhuong0209/DLT-Normalization,ok,head,18683f5f4a3db4ac60cd6600525728dc9fa84747,1,1,17,9,playwright|pytest,black|flake8|isort|mypy|playwright|pytest|ruff|tox
+SoujanyaDasRoy/Nirik,ok,as_of,6928e5108a0a38604b9883bbf89bce99756d2833,0,0,0,5,,eslint|jest|tsc
+Takas0522/ws-demo-beginner-and-intermediate,ok,as_of,732dca1d21ef345b7b4df1da9a24aabd94ed01a0,0,0,0,2,,
+TheCardGoat/lorcana-simulator,unavailable,,,0,0,0,0,,
+Thethetrader/thethetrader,ok,as_of,90d655c1a010c673cdf4c44bcf6c47fd0e664506,1,1,1,19,,eslint|mocha|prettier|tsc
+TanNhatCMS/awesome-trae-agent,ok,as_of,e96f7a872dec0d6e199d100f81190859e395e037,0,0,0,6,,tsc
+TheFool-yiqi/student_ddl,ok,as_of,22ccdafb1b4fa8a961b01468c41328586973ef0d,0,0,0,4,,tsc|vitest
+Stair-Crusher-Club/scc-app,ok,as_of,fa09b454460fcc76a639039e92286f5a65f550b0,1,1,6,9,,eslint|jest|maven/gradle test|playwright|prettier|tsc
+SpineEventEngine/embed-code-go,ok,as_of,eab258246a3db1d7ecbc60eeda23e213cfc5677d,1,1,3,2,codecov|go test|golangci-lint,codecov|go test|gofmt|golangci-lint
+SocketDev/socket-registry,ok,as_of,d170811a1c94171aface336df8e0c03bee0d2a2c,1,1,18,8,playwright|shellcheck,markdownlint|playwright|pre-commit|shellcheck|tsc|vitest
+T-rav/hydraflow,ok,as_of,e3f247d00171b406087c2555dc17aca86105874c,1,1,10,5,playwright|pyright|pytest|ruff,isort|jest|playwright|pre-commit|pyright|pytest|ruff|vitest
+TheDecipherist/claude-code-mastery-project-starter-kit,ok,as_of,61fbb99d59449bd5b6567820692ccf1ee55904f0,0,0,0,4,,playwright|tsc|vitest
+UltraXn/CrystalTidesSMP-Project,ok,head_fallback,70d0742990eae1558e6a8b1b169daa445f4e0551,1,1,4,14,vitest,cargo test|eslint|jest|playwright|prettier|tsc|vitest
+TruMedia-Creative/bmiranda-law,unavailable,,,0,0,0,0,,
+Stephen-Coloma/kitakita,ok,head,1c27efcbc8055a45a4a84883061fcaac8d70ea65,0,0,0,12,,eslint|jest|prettier|tsc
+TruMedia-Creative/live-events-dashboard,ok,as_of,ba021c0846a53566a3bfde95009077974d2da535,1,1,2,18,,eslint|prettier|tsc|vitest
+Underwater-AI/uwater_app,ok,head_fallback,66830c85dae38385e9f81533c26e1dfa2df43f4d,0,0,0,2,,maven/gradle test
+UtmostCreator/awesome-ai-utmostcreator,ok,as_of,a94e8139cd348ffaa8ea72da86bc6baf2e260632,1,1,4,12,phpunit|shellcheck,biome|eslint|phpunit|playwright|pre-commit|shellcheck|tsc|vitest
+VieiraGabrielAlexandre/reptile-collection,ok,as_of,b37fd00b21f360ce757a18f38d9ba57835e0187f,0,0,0,5,,eslint|go test|gofmt|jest|tsc|vitest
+Vinicius-Christ/Jarvis-Project,unavailable,,,0,0,0,0,,
+VSF-QC-TTS/vsf-qc-copilot,ok,as_of,98d6912b4f4c330189df63002f9e0992e712d17a,0,0,0,5,,eslint|maven/gradle test|prettier|tsc
+USS-Parks/Lamprey-Harness,ok,as_of,dc1c714ec091147a57561270c3fb8c74cbb20e8a,1,1,2,7,tsc|vitest,eslint|playwright|prettier|tsc|vitest
+Uomi-network/agents-skills,ok,as_of,a4ce950d83f46dc0b87c37d00e9c44a6963cf298,0,0,0,0,,
+VSF-QC-TTS/vf-qc-copilot,ok,as_of,551f584465c17a7e5b8a570d73a3fcc76e79cba8,0,0,0,5,,maven/gradle test|tsc|vitest
+Vinicius-Evangelista/McpGuard,ok,as_of,60f2bae0e700eccb8c9613cfb4062dabdcbe655f,0,0,0,4,,dotnet test
+Vincent-20-100/metadev-protocol,ok,as_of,11b5fbd5ccdf2ea215f4da1342be266be92230be,1,1,4,2,pre-commit|pytest|ruff,pre-commit|pytest|ruff
+WangXueQun-H/AI-SDLC-Workshop-Day1n2-Wang,ok,head,f790b57c4ae4e199c9231e9a49e3559334f089fc,0,0,0,0,,
+WesleySmits/oh-my-brand-wp-fse,ok,head,0e1f7fa25f380796a963270cb83013e13ccb7e56,1,1,1,11,codecov|eslint|phpunit|playwright|vitest,codecov|eslint|phpunit|playwright|pre-commit|prettier|tsc|vitest
+WannaCry081/Optimom,unavailable,,,0,0,0,0,,
+WhatIfWeDigDeeper/claude-code-coursera,ok,head,0dbc892a81c7bf4c5f55f2cafc182a27de86a4b4,0,0,0,5,,eslint|jest|playwright|tsc
+SuperManifolds/dotfiles,unavailable,,,0,0,0,0,,
+WannaCry081/React-Native-Workflow-Starter,unavailable,,,0,0,0,0,,
+Youssef-Ashraf2099/World-war-stratagy,ok,as_of,0cc1f9c58809c2c1c4b0e0c0a7ed04029ce69d39,0,0,0,7,,cargo test|go test
+Xiangyu-Hu/SPHinXsim,ok,as_of,c0442dfa7e30036089196db1669b09437a9ea4b3,1,1,2,2,pytest,pytest
+WorkNFlow/ai-coffee-shop,ok,head_fallback,53283ef940cc61f7ffa5034c8101ef356a3e0226,0,0,0,2,,tsc
+Women-Coding-Community/java-bootcamp,ok,as_of,c3828fda8c94f632324dd128d9d93f1b468c891c,0,0,0,1,,maven/gradle test
+YanagiOrigami/slime-ttt,ok,as_of,76daafe1d97f8cd1c8152fb89e1d5dd562ba0ed8,0,0,0,1,,black|flake8|isort|pytest|ruff
+Yariki/reconhive,unavailable,,,0,0,0,0,,
+WenJunDuan/Rlues,ok,as_of,5eb6189d373f4e816771b858c3263ed41d84a780,0,0,0,0,,
+Vigilox/evelyn-tax-copilot,ok,head,55365fbdc2a3d2ea9319ef9fc901c991b2ad6b3c,1,1,1,6,,eslint|jest|tsc|vitest
+a3tai/openclaw-go,unavailable,,,0,0,0,0,,
+Zwartmit/RocketGame,ok,as_of,ae02a319ecac944a077243914c0a8d271e9bd8cf,0,0,0,3,,eslint|tsc
+Vvanlaar/orch,unavailable,,,0,0,0,0,,
+WilliamXu070/Looky,ok,as_of,44c67419ebce674560ac45ababa86ba119d4c889,1,1,2,3,,cargo test|swift test
+Yahia89/ordering-food,ok,as_of,ef3c3188c9cd854fc1d9f7e8ae9de524f571f5d3,0,0,0,2,,tsc
+a-trivino/next-step-events,ok,as_of,41e1014f675213fb88577d739035ae237d10c955,0,0,0,4,,eslint|playwright|tsc
+ZaxbyHub/ragappv3,ok,as_of,7f14c86291242f4b18aac2448c8599f27de734d2,1,1,1,6,pytest|ruff|vitest,eslint|isort|jest|pytest|ruff|tsc|vitest
+acme-skunkworks/eslint-config,ok,as_of,80f06924ef8f6cf6c92cb238bf86eefa25d8c37e,1,1,6,7,eslint|pre-commit|shellcheck,eslint|markdownlint|pre-commit|prettier|shellcheck|tsc|vitest
+ai-dynamo/aiconfigurator,ok,as_of,2feebac532a84725c9f468861f16dac3e4ed3097,1,1,18,6,eslint|prettier|pytest|ruff,cargo test|eslint|flake8|isort|pre-commit|prettier|pytest|ruff
+adam-s/volatio,ok,head,62cab6f7adb9f3c35c7b99136e2ea6f3e488efb7,1,1,1,44,codecov|playwright|pytest|ruff,biome|codecov|jest|playwright|pre-commit|pytest|ruff|tsc|vitest
+adamcharnock/gw2-mcp,ok,as_of,49b30a8599ed1d557d826393cb608ea1cf42e784,1,1,2,4,cargo test|clippy|rustfmt,cargo test|clippy|pre-commit|rustfmt
+agentculture/colleague,ok,as_of,134476beee4a04ef30548ba31c15aa06823d8700,1,1,2,1,black|flake8|isort|markdownlint|pytest,black|flake8|isort|markdownlint|pytest
+ak110/pyfltr,ok,as_of,61ab230381ccfae84b1beb27b53f2c53f061b559,1,1,6,3,pre-commit|shellcheck,flake8|isort|mypy|pre-commit|pylint|pyright|pytest|ruff|shellcheck
+Yash000/9tattvas,ok,as_of,1f6278e818ce34edcc758bb4015b74a68be9ab40,0,0,0,0,,
+akirschke15-cmd/Cato-Registry,ok,as_of,dfacd678e5a5cf7801cce0b874b778e4ded75f0c,1,1,2,5,mypy|pytest|ruff|tsc,eslint|jest|mypy|pre-commit|pytest|ruff|tsc|vitest
+alex-tgk/saasquatch,ok,head,d750941469809439f68af0cbd3e2f8d438ad9502,0,0,0,7,,eslint|jest|tsc
+agent-volumes/agent-volumes-spec,ok,as_of,79c20c25abccf4acc9874bf921ed2489aa1c7aec,1,1,7,5,markdownlint|prettier,markdownlint|pre-commit|prettier|tsc
+albertcastineira/copilot-guidelines,ok,as_of,941cd33f108f3c931c3e2a35f31271a4e896daaa,1,1,1,0,,
+abeldotam/bmad-viewer,ok,as_of,60b01b2e33db521cb6c26d78e02cdc85b0a939d6,1,1,1,4,,eslint|playwright|tsc
+alexanderdfree/Fantasy_Football_ML_AWS,ok,as_of,9f198d5d82219c426914383e5e9c364c97a8668d,1,1,22,5,codecov|pytest|ruff,codecov|pytest|ruff
+aimsise/seedbraid,ok,as_of,493f284f576507c98fd01efada03119759ad82c0,1,1,3,1,mypy|pytest|ruff,mypy|pytest|ruff
+aharstad91/bimverdi-v2,ok,as_of,494fc71e819e357ea6996ebde5e5772434bd3418,0,0,0,2,,
+alexanderyoza/alexanderyoza,ok,as_of,db63e876c4e38fe9cf11230ef03a388309913d26,0,0,0,1,,
+alexeu00999/vpsbench,ok,as_of,d388d124b87db638c038374a2bae611b89a88f16,0,0,0,2,,go test|gofmt|golangci-lint
+adityasingh2400/SwarmSell,ok,as_of,b2fdc9b0f05fa199b31e00c79137e3e08e5712a8,0,0,0,5,,playwright
+alialgmass/smart-pos,ok,as_of,3fa1341463421f4f9d49f8f0a3b6ad23b664635f,1,1,2,27,phpunit,eslint|phpunit|prettier|tsc
+aicreator350/aurionOFFICIELLE,ok,as_of,5593cf3c72898ea9fc67225d452fe38f866ba6dd,1,1,3,33,eslint|playwright|tsc|vitest,biome|bun test|eslint|go test|gofmt|jest|playwright|prettier|tsc|vitest
+a2mus/smart-da3m,ok,as_of,0def8c67922ff9ebaff8bc7ed43145bb7bc75433,1,1,1,8,playwright|pytest,black|eslint|flake8|isort|playwright|pre-commit|prettier|pytest|ruff|tsc|vitest
+alien-id/agent-id,ok,as_of,1338614001ec8448df53de4b1b606759bcbf6a39,1,1,3,9,bun test,bun test
+allin-sh/crafts,ok,as_of,22cf3e7091c0343dfe0835cfd148ae234f0a756c,0,0,0,7,,biome|tsc
+amo-tech-ai/rocket-path-ai,ok,as_of,a616047d64d09aed38383d81350e0c85a66ae5a0,0,0,0,9,,eslint|jest|playwright|tsc|vitest
+akmadian/alexandria,ok,head_fallback,16ff0c33941b932eb8d704ab612c132b43ff5c48,0,0,0,0,,
+ammonfife/sakima.co,unavailable,,,0,0,0,0,,
+alexandrecastello/rails-pokedex,ok,head,40daba8eb996bcebc2d939b7a27cd9c614bfcb19,0,0,0,2,,rspec
+amazingsyp/pokemon-ontology,ok,as_of,4e2e821807a1eee042e179b1bca956c4696c9f90,0,0,0,1,,playwright
+angelestrada14019/segurodata,ok,as_of,e651e2270cb1fc1f5317b504a15da68dd1819853,1,1,1,4,,pytest|ruff|tsc
+anishakode/Boring_AI,ok,as_of,3ccb20543dad3af4ae814e1aecddc9b371398002,1,1,1,2,,tsc
+anishakode/Steward_AI,ok,as_of,c9a1d6cfd674d72576208863a5f4c694f9130e50,0,0,0,2,,pytest
+aiaihome/SinotransAI,ok,as_of,d818105b0a5afe70993ddc18770896a538f19ed3,0,0,0,3,,maven/gradle test|tsc
+alienstro/mediapipe-scroll,ok,as_of,120c56d61b1006a5b68315fcde2b3c9538ee46b7,0,0,0,0,,
+algolia/instantsearch,ok,as_of,ad04f65c4ddfbebc58cf35f0b8cc483821b61458,1,1,7,37,eslint|jest|playwright,eslint|jest|playwright|prettier|tsc
+anhnt2003/document-research,ok,as_of,85bbaa6d89ee8efa865685ccaaba1583efeae445,0,0,0,3,,mypy|prettier|pytest|ruff|tsc|vitest
+aonoa/vben-admin,ok,as_of,015d90a23668e409a1d888d903266a275e873984,1,1,13,48,codecov|shellcheck|vitest,codecov|eslint|gofmt|playwright|pre-commit|rubocop|shellcheck|tsc|vitest
+arpit-pm1/agentic-setup,ok,as_of,a70090bb1d0f5d5895141616364b916c4b3ad817,1,1,7,6,tsc,eslint|pre-commit|prettier|tsc|vitest
+appmobiliza/platform,ok,as_of,ba75360deb1877bd53532a1069fdba97400dc6a2,0,0,0,30,,biome|jest|tsc
+asafelobotomy/iCloud-Drive-Downloader,ok,as_of,f7447b7d48f8453e0be9808e163f0fc68171dbde,1,1,2,2,mypy|pytest,mypy|pytest
+apdarr/lace,ok,head,29be628e15ed91e0b0f5c5b4e6c9b1b9e108b45d,1,1,1,2,rubocop,rubocop
+althof3/TCG-auction,ok,as_of,7002dd3abf5d56646c1da000d23157a079596000,0,0,0,8,,eslint|maven/gradle test|tsc
+auxi-wardrobe/auxi-all-in,ok,as_of,3bcd310e9dc100c2b26bdd9e924ae27ce66c3e02,1,1,1,1,pytest|tsc,pytest|tsc
+audunstrand/status-app,ok,head,f91d5986dd81cd9de79504183b72a8c25b31b04c,1,1,2,4,,go test
+azeemorg/debate-agent,ok,as_of,f15c7bf374f743a6c3391cdd4fa57bb051d1e67f,0,0,0,2,,eslint
+bach619/sc_auditor,ok,as_of,f8868056596d084689fdcd359aa0da0925e30a94,1,1,3,7,codecov|eslint|pytest|ruff|tsc,codecov|eslint|pre-commit|pytest|ruff|tsc
+aurokin/agentchat,ok,as_of,df415a357c85620872cd9981fd7cac0d42eb5b11,1,1,1,19,,bun test|eslint|playwright|pre-commit|prettier|tsc
+bamboounderwear/astrodeck,ok,as_of,58e0ac45e0d779daffb8ea75705a538e0eb9b85b,0,0,0,4,,eslint|prettier|tsc
+aram-devdocs/GoudEngine,ok,as_of,e1cba31130962e2d8787e4ab2724fd131782e31b,1,1,13,19,cargo test|clippy|codecov|dotnet test|gofmt|markdownlint|maven/gradle test|playwright|rustfmt|swift test|tsc,cargo test|clippy|codecov|dotnet test|go test|gofmt|markdownlint|maven/gradle test|playwright|pre-commit|rustfmt|swift test|tsc
+argenkiwi/ambler-ts,ok,as_of,4aaae9642f25d0e62c4ff6e01e7a4faa000eef6e,0,0,0,1,,
+austinyuch/finance_algorithms,ok,as_of,f17d354be277b7bff4c88115ca04254563ec0c3e,1,1,3,4,mypy|pre-commit|pytest,mypy|pre-commit|pytest|tsc|vitest
+amd/gaia,ok,as_of,b87dfc31f81bc7edaca99980b76288a70ffe84fb,1,1,63,12,black|codecov|go test|gofmt|isort|jest|pylint|pytest|tsc|vitest,black|codecov|go test|gofmt|isort|jest|mypy|pylint|pytest|tox|tsc|vitest
+arioch666/AgentFrameworkBootstrap,ok,as_of,d38884542e58e33e7a7a49abe9455fff06b90bb7,1,1,1,0,,
+bankofcryptoassets/bitmor-core,ok,as_of,7ed9af38ea9755ac8f3eff8353877838f138e880,1,1,5,9,,mocha|pre-commit|prettier|tsc
+axross/ptcgp.axross.dev,unavailable,,,0,0,0,0,,
+alexxsssun-byte/AI-Swarm-Hivemind,unavailable,,,0,0,0,0,,
+bkpeh/todo-app,ok,head,ca9a669f86b3fa0b500f7bb025b4a126c93403a5,0,0,0,0,,
+asnk633/MediaHive,ok,as_of,b462d596043d6bd142b70543cb6939bf00ccc7b4,1,1,13,21,eslint|jest|playwright,black|cargo test|eslint|jest|maven/gradle test|playwright|tsc
+brianmontero18/astral,ok,as_of,a0fa5d0ccca68c3e0e6bff77a5421cd81c2cbcfb,0,0,0,7,,playwright|tsc|vitest
+authcrunch/authcrunch,ok,as_of,2282d509a55d86ec8084bab07c7b6ead74b42a54,1,1,3,2,,go test
+brandonkramer/which-key-lazy,ok,head_fallback,89e0950f9d09437dcd88df4ce0132f3981a634ef,0,0,0,1,,maven/gradle test
+blocknavi/convex-batch-processor,ok,as_of,79258365cf7aabcd0a8f1ad936793d85b8d90ea1,0,0,0,5,,biome|tsc|vitest
+bruce808/pet-central,ok,head,2b0bed095a6ef1a1cbdfb59065e18ee72ccbf429,0,0,0,57,,eslint|playwright|prettier|tsc
+buddingengineers12345/python_project_template,ok,as_of,05e5411cbcb744ec0b1413e1644b14a5522b4de6,1,1,11,3,codecov|pre-commit|pyright|pytest|ruff,codecov|flake8|isort|pre-commit|pyright|pytest|ruff|shellcheck
+boyazuo/yunxing-ai,ok,as_of,3791ecd52e185cb79ff6bc76cfc381378fe4640b,0,0,0,4,,biome|maven/gradle test|tsc
+bharm16/nextreel-lite,ok,as_of,85c1afef0ddaa4da479ec6dd09b8ffd2d2688bf8,1,1,1,4,black|codecov|flake8|mypy|pytest,black|codecov|flake8|mypy|pylint|pytest
+canonical/hpc-team,ok,as_of,8777e522540284afe02cf68dd7a2af505709b393,1,1,8,1,,
+caovinhphuc/React-OAS-Integration-v4.0,unavailable,,,0,0,0,0,,
+cbnsndwch/maquette,ok,as_of,aa0d54593611c4061889b593e4c196917f81e4f6,1,1,1,32,,biome|jest|pytest|tsc|vitest
+cgRGM/rivercitymd,ok,as_of,c45a44fbe33ca7aa83e5423fef84e631fb8684dd,1,1,2,8,,eslint|prettier|tsc|vitest
+charankumarnaidu703-sketch/Face-Biometric,ok,head_fallback,13d6dcce6685dbd1ab59c146b792c7f13d7ea4d7,0,0,0,1,,
+benbaichmankass/ict-trading-bot,ok,as_of,a5f81c51dc0008c7776a00071cdb1344d1fb8c9d,1,1,86,6,pytest|ruff|shellcheck,pytest|ruff|shellcheck
+btabaska/simpler-grants-documentation-automation,ok,as_of,89100d2b054c89bebc2a96738f79d8d4a83aa6e5,1,1,2,6,,tsc
+bbplayer-app/BBPlayer,ok,as_of,76079dac107c97f3b4f20f62df8dbad319d4f9e9,1,1,6,31,,eslint|jest|pre-commit|prettier|tsc
+b4CU-R4U/neuroverse-presentation-automator,unavailable,,,0,0,0,0,,
+bcgov/small-claims-assistant-prototype,ok,as_of,b33e738eb5131cc03669828081ca3c5764c1ca0f,0,0,0,4,,eslint|jest|tsc|vitest
+bridgeshi85/playwright-pytest-allure-framework,ok,as_of,c0394e327fee1df338eb9ea2801d677b81651582,0,0,0,4,,eslint|playwright|pytest
+bs-koo/oh-my-gx,ok,as_of,ae4ae047423e0204a7fb2db5730ca15038ef1219,1,1,3,0,,
+chroniicallydiistracted/LorcanaChamp,ok,as_of,29bcd77ded0d16ca37d32c54744b3ca1fab84566,0,0,0,3,,eslint|pytest|vitest
+blhk0532/nordic,ok,head,50e1136bf7a5677e8c43e2547e415a6e7e323978,1,1,2,9,,eslint|phpunit|playwright|prettier|tsc
+cmpute/dashu,ok,as_of,40f465b62e5d8f4198efc43871e3ce601d03dc93,1,1,4,12,cargo test|clippy|rustfmt,cargo test|clippy|rustfmt
+cheatplayer-code/AI-Shield-,ok,as_of,8a25c89a6e31976fd2668a1affafdde673cfb2a2,0,0,0,1,,pytest
+chroniicallydiistracted/illumidroid-lorcana-bot,ok,as_of,cbfac1a0fc704ab3ca967840ab67d5cfbb133ff7,1,1,1,5,,cargo test|eslint|pytest|vitest
+bvshi/fodswap,ok,as_of,d11b2ef6d64f62ce8c04e8f3bd834f17c08a75f3,1,1,1,6,,eslint|pre-commit|prettier|tsc|vitest
+benmoussa-younes/bitcrafts-toolkit,unavailable,,,0,0,0,0,,
+chudno/zerovibe-app-template,ok,as_of,c1d4465af64c0f9aa1baf2ef8d06201d45509991,0,0,0,2,,go test|gofmt
+cogni-dao/cogni,ok,as_of,d1e528631226ccf7a452d69b8ad99fb27efe845f,1,1,17,90,playwright|shellcheck|vitest,biome|eslint|jest|playwright|pre-commit|prettier|shellcheck|tsc|vitest
+chernikov/olx-ai,ok,as_of,648d1c1876ece1dd0bef167010ebad22a66e4e0f,0,0,0,7,,dotnet test
+chroniicallydiistracted/Botcana2.0,ok,as_of,e1fe0b2c098f76beaa996853aba99b293d6000ce,0,0,0,2,,eslint|vitest
+codemie-ai/docs,ok,as_of,577bd32dfdf815639af09c0cc8c674301f7aa211,1,1,3,6,eslint|prettier,eslint|markdownlint|pre-commit|prettier|tsc
+cristian-robert/autonomous-automation-tester,ok,head,1bc7762a136c6f43f8f82e9c521398bd8131f9df,0,0,0,0,,
+crgarcia12/liliput-boxing-ring,ok,as_of,01201d402c42681787edf572c27e0d76ace0b560,0,0,0,0,,
+d-subrahmanyam/deno-fresh-microservices,ok,as_of,28cfec9e25a6128dddf72e00988c3abdbde22454,0,0,0,2,,
+ckvishwa/AuraO,unavailable,,,0,0,0,0,,
+cinar/indicator,ok,as_of,7cba43f3e3f507d610758821b2ba35bd38114771,1,1,4,2,codecov,codecov|go test
+crgarcia12/compy,ok,as_of,a6aa012d51f241bcbe3687e7c0e59fbc9bea16c9,0,0,0,104,,codecov|eslint|mocha|pre-commit|prettier|tsc
+daintreehq/daintree,ok,as_of,440f582c99fe5464ed7c569becd9f013cf626803,1,1,15,21,playwright|shellcheck|vitest,eslint|playwright|pre-commit|prettier|shellcheck|tsc|vitest
+cohen-liel/hivemind,ok,as_of,918dd9b5aa7e4eca42979882bb34967c184a044e,1,1,1,8,pytest|ruff,flake8|isort|jest|mypy|pytest|ruff|tsc|vitest
+cwijayasundara/claude_harness_eng_v4,ok,as_of,9889a366d19a018a417b35cf85312365dc22d64d,0,0,0,3,,playwright
+damienstanton/whiteboard,ok,as_of,9db156442683226440e059753e83efd073f1b9c1,0,0,0,2,,tsc|vitest
+curiositech/some_claude_skills,ok,as_of,abeb81ae7d7065f99da82c5376aff659e206554c,1,1,4,18,,eslint|tsc|vitest
+dariushoule/roorecon,ok,as_of,05ca4d7fc7e7c41ec56d3a8c1b23444def70733b,0,0,0,0,,
+dandi-compute/aind-page,ok,as_of,14e0b9bce44d0f6db38d6e997c351b0e16fa1d07,1,1,3,4,codecov,black|codecov|pre-commit|prettier|vitest
+danielraffel/pulp,ok,as_of,759669953c814b379a3f465d0b11d527452236c9,1,1,55,16,clippy|codecov|maven/gradle test|playwright|pytest|rustfmt|shellcheck|swift test|vitest,cargo test|clippy|codecov|maven/gradle test|playwright|pytest|rustfmt|shellcheck|swift test|tsc|vitest
+camilordceo/rentmies-reloaded,unavailable,,,0,0,0,0,,
+cioina/cioina.azurewebsites.net,ok,head_fallback,38ee587c716cd03df1756548e368b46cdf0cdc21,0,0,0,3,,eslint|jest|markdownlint|prettier
+crgarcia12/ifr-pilot,ok,as_of,5a4e66e4596e5cbc8c999a6f53682ec21c7ff153,0,0,0,1,,
+dbravoan/dba-stack,ok,as_of,2fc7beb408759fbcc2a805fccc707da15b37a655,1,1,4,1,phpunit,phpunit
+crgarcia12/techadvisor,ok,as_of,2c95e55fbb509044f9dde98c685aa98ef0f43388,0,0,0,336,,bun test|codecov|eslint|jest|markdownlint|mocha|playwright|pre-commit|prettier|rspec|tsc|vitest
+deOliveira-R/ORPHEUS,ok,as_of,2e159ac8bf5dd903b2e75714d1524f4bf33a202c,0,0,0,1,,pyright|pytest
+damienstanton/blog,ok,as_of,7225e598ac81f3c84d496d30633f838763b70c09,0,0,0,2,,tsc
+dcc-mcp/dcc-mcp-3dsmax,ok,as_of,f470e36a6b2ba7a495ccb328661bb0cc29e97e80,1,1,2,2,codecov|pytest|ruff,codecov|pre-commit|pytest|ruff
+derekslinz/PAI_Silenced,ok,as_of,300f6fadb71afdc33c5156e760fdbb17a58727fc,1,1,2,0,,
+cuioss/nifi-extensions,ok,as_of,0fb8f5667a68f3b82058751eaee0ed79ab407799,1,1,7,15,playwright,eslint|jest|maven/gradle test|playwright|pre-commit|prettier
+deanmoses/tacocat-gallery-hosting-aws,ok,head_fallback,5bc0a66fb92d95451e0bc6516bbc9c39c5a6e51e,1,1,3,2,pre-commit,pre-commit
+danielvogler/ai-skills-library,ok,as_of,779b98c82326d85c806a74c70798d45eccdb5acd,1,1,5,0,markdownlint,markdownlint
+darthlinuxer/Agentic-Skills,ok,head,6fe7e0e2ba2ec7f5e4606c628ebc3dcd1a51d905,1,1,6,0,,
+decebals/claude-code-java,ok,head_fallback,049043449da59b04dc8fa9967466b171be5e49a7,1,1,2,0,,
+dess079/sylvain-builder,unavailable,,,0,0,0,0,,
+darellchua2/opencode-config-template,ok,as_of,952dc2dac72b61ac83c5b3946ea612a4ffb535a8,1,1,1,0,,
+dawsonblock/OracleOS,ok,head,fcaabb14ee72cf3f2945238c8ccf5d801cbf9509,1,1,6,5,swift test,black|cargo test|flake8|isort|mypy|pytest|ruff|swift test
+didacusdev/linux_cheatSheet,ok,as_of,052515fc52b19a0c57f4f49f8e76d20c1b0abe69,0,0,0,5,,eslint|tsc
+devopstales/aiskillgrid,ok,as_of,8b9fbdc6a0c764ef2d1db23c06bef5b1ba9fa6f3,1,1,1,1,,
+dhaim-svg/GitHubOverview,ok,head,54e4b5f5aa34938e0fdd607de4e7cbc6c8a76c92,0,0,0,1,,
+detain/phlix-server,ok,as_of,b038a2d591bd4580a0767cc8f53962ab37f65746,1,1,6,5,codecov|phpunit|tsc,codecov|phpunit|tsc
+deyvidyury/job_pilot,ok,as_of,fd13d93d42ac361849471482ce5e9606372e4725,0,0,0,3,,eslint|tsc
+devhysterical/ielts-master-hub,ok,head,2ed15a7f202dc1c5f05c6ea4ac33b25cfbe623c6,1,1,1,6,,eslint|go test|jest|prettier|tsc
+dataelement/bisheng,ok,as_of,6c55be5f802575c7036ee13897d6e8a23af6bef2,1,1,5,2,,flake8|isort|playwright|pre-commit|pytest|ruff
+dimspell/extractor,ok,as_of,c8eec54a00cbb7b3890fff42adb72d7b1aabdf54,1,1,2,6,clippy|rustfmt,cargo test|clippy|rustfmt
+dirien/stop-building-portals-start-building-conversations,ok,as_of,3c2ded6c99ff8120f483fb1a1891dc110c38761a,0,0,0,5,,tsc
+dev-longshun/newapi-zongbao,ok,as_of,bddfcdfadb6a0232501e51c82d6f20f363f14db1,1,1,1,5,,eslint|go test|jest|prettier
+doravidan/supreme-ralph,ok,head,43d53887e274e50ad4da80d3cc2c03f62fc298bc,0,0,0,5,,eslint|tsc|vitest
+dolsoon/my-awesome-project,ok,head,0cfb8651e0d3ee8d4442fc0c6c0e0cbfedd2bc09,1,1,3,2,bun test|cargo test|dotnet test|go test|maven/gradle test|mypy|pytest|rspec|ruff|swift test,bun test|cargo test|dotnet test|go test|maven/gradle test|mypy|pytest|rspec|ruff|swift test
+dimple1024/ebay-flights,ok,as_of,76dc6ca8fc9f9539b8f3e81d2d70ed0fec2fdee5,0,0,0,1,,maven/gradle test
+dotBunny/NEXUS,ok,as_of,1fa8cea8643a3eaaf28754d87f426603a4f7effc,0,0,0,0,,
+dialpad/dialtone,ok,as_of,35effc7696ee8cc7305248adaa18b1eac825ca91,1,1,23,37,eslint|maven/gradle test|playwright,eslint|jest|markdownlint|maven/gradle test|mocha|playwright|pre-commit|prettier|tsc|vitest
+dougfer/savings-tracker,ok,as_of,96dab8af1060337765d2fded85eca7744cf9ad64,0,0,0,5,,eslint|jest|prettier|tsc
+divinevideo/divine-web,ok,as_of,9d77c523d13ad7cedff795a9138d5019150f970e,1,1,5,7,shellcheck,eslint|jest|playwright|shellcheck|tsc|vitest
+dtg-lucifer/nextjs-trpc-frontend-template,ok,as_of,9744a2ef7da4f44bfc032965508dc16133898d49,0,0,0,3,,biome|tsc
+dubgyd/automotive-antigravity-agents,ok,head,2cdcdf54b51c4528dbf9fff8ff8757e4bd61cc87,0,0,0,1,,
+duc-cute/course-english,unavailable,,,0,0,0,0,,
+dundas/agentbootup-public,ok,head_fallback,47b89745588c3057f0ccd0517a2eb8967df27054,1,1,6,5,bun test,bun test|tsc
+dundas/uhr,ok,head_fallback,c5c155774c9f1dce4b000fde0b9af1eee8dcb73a,1,1,2,2,,biome|bun test|tsc
+dupipcom/morpheus,ok,as_of,2384c53f2f8c5694fdc1ac333d6b81940ace4dff,1,1,2,3,,eslint|tsc
+dzevs/zynk,ok,as_of,3d10a90799282b4371abfff2ddc7fbcbd24b3208,1,1,5,5,clippy,bun test|cargo test|clippy|pre-commit|rustfmt|unittest
+drmoisan/mix-calculator,ok,as_of,f133e8f59907d14edbe57c30bc6830045fe2ee7e,1,1,6,1,black|pyright|pytest|ruff,black|flake8|isort|pyright|pytest|ruff
+drmoisan/drm-copilot,ok,as_of,67c871eb7043755c9b5ba2a62e80fdfa2ba1a7f2,1,1,13,13,black|codecov|pyright|pytest|ruff|shellcheck,black|codecov|eslint|flake8|isort|jest|mocha|prettier|pyright|pytest|ruff|shellcheck|tsc
+devturco/thiago-dev-template,ok,as_of,dbfa184c1ee95b3392c00e8397784d9c66edf25c,0,0,0,0,,
+drtx32/agent-skills,ok,as_of,5acb887f3fd5f4394c3a077be8f21326110e4538,0,0,0,0,,
+dirien/yet-another-agent-harness,ok,as_of,5bc3b04124d4d8d7f80cc6974a665b2a47e53639,1,1,5,1,go test,go test
+dschonholtz/MultiMagicDungeonWeb,ok,as_of,fe2c847f15cee1cbe53afda4eb13fb5e88fa3366,0,0,0,3,,playwright
+dngioidev/ToastMasterHelper,ok,as_of,091b5ba31e651f2452ba12214a1ac17995976e8b,1,1,1,4,,eslint|jest|tsc|vitest
+drivenets/design-system,ok,as_of,3f14f7f928ff5ce6dbd9ed4bde00d65a942007ff,1,1,10,29,,eslint|playwright|pre-commit|tsc|vitest
+drmoisan/TMW,ok,as_of,dfd08b9bbaef03fe2a8865efedfd7b2233b0b927,1,1,18,22,dotnet test|eslint|playwright|prettier|tsc|vitest,dotnet test|eslint|playwright|pre-commit|prettier|tsc|vitest
+ecomhub200/Federal,ok,as_of,bc28202dd01eed05f0873ee5ef7e8d3b8e78f683,1,1,56,9,playwright,playwright|ruff|tsc
+edmilson-torres/wails-template,ok,as_of,74c419abba421206f050c7464772696cf7d9adb0,0,0,0,4,,eslint|go test|prettier|tsc
+efiadm/informatik-ai-studio,ok,head,5442d4f97c06a78abf2adb37a39cab569f23283e,0,0,0,7,,eslint|playwright|pre-commit|prettier|tsc|vitest
+edwinbustillos/opencode-agent-skills,ok,as_of,d14650009cba8dd901128b7faefcbec24c2f30dc,0,0,0,0,,
+edsonsinfc/gestaoPadeiro,ok,as_of,2dfb345b1bf4e7a6838785e3bbb4f32d02dd9169,0,0,0,4,,maven/gradle test|playwright
+eliasnepo/ecommerce-eda-mfe,ok,as_of,1b7626009a47694522acdf2e616683ad235ff84a,0,0,0,13,,jest|maven/gradle test|tsc|vitest
+engremran07/gsmvault,ok,as_of,2c47f0503b8a4755a17db69b3bed43bb9ce8d0e1,1,1,20,4,pyright|pytest|ruff,black|flake8|isort|mypy|playwright|pre-commit|pylint|pyright|pytest|ruff
+engakhattab/DEPI_Angular_project,ok,as_of,3f9ca770aa17e4663d2a8b3ef3ce91297f91f3f7,0,0,0,2,,prettier|tsc
+drillan/note-mcp,ok,head_fallback,5ce680bf56ec781a6501e2363b8091d6cf3205e1,1,1,1,2,mypy|pytest|ruff,isort|mypy|playwright|pytest|ruff
+edjan11/SegundasVias,unavailable,,,0,0,0,0,,
+edwardloopez/travel-app-repack-example,ok,as_of,be1506daa084f6eb491f113415c4ea68e3a69048,0,0,0,18,,eslint|jest|prettier|tsc
+erkez/packer,ok,as_of,7bc26aaa2c2e9b2e2ecb64a349975f297c721308,1,1,7,12,eslint,eslint|prettier|tsc
+drown0315/quick_observability_pipeline_demo,ok,as_of,d3695d15da2ca8e906056f7eed2acd7691af9223,1,1,1,3,pytest|ruff,pytest|ruff
+esterkane/eudi-intel,ok,as_of,bdab68fa89617cfacf9bc762c7c6795b22133bdd,0,0,0,4,,black|mypy|playwright|pytest|ruff|tsc
+einja-inc/einja-management-template,ok,as_of,df9622b6a018122fbdc4b2affd1e9cf22e9bf7c5,1,1,7,30,,biome|jest|playwright|pre-commit|tsc|vitest
+eliferjunior/Claude,unavailable,,,0,0,0,0,,
+enzomar/speakeasy,ok,head_fallback,4d4594655eaf97317106d63fd9d6ca80d49ea4f0,1,1,1,5,,eslint|maven/gradle test|pre-commit|vitest
+eriklee1895/writing-agent-harness,ok,as_of,5fdedefe171d3fd888a9df709f203ba786e810d3,0,0,0,1,,playwright|pytest
+etendosoftware/etendo_schema_forge,ok,as_of,ac7b116624d2aa9919d2da22f931c479e22c0435,1,1,14,6,vitest,jest|playwright|vitest
+em-jones/staccato-toolkit,ok,as_of,f5c802899682f2442370a106489f5ef568fbf942,1,1,1,8,shellcheck,eslint|go test|gofmt|playwright|pre-commit|prettier|rubocop|shellcheck|tsc|vitest
+ericpzh/AC27LevelEditor,ok,as_of,d20fa39231873b1c0aa0a5451772c45dff079fbf,1,1,1,3,,jest|playwright|vitest
+enoch3712/OfficePlane,ok,as_of,b8e79b86a0b42e58570d398a5db340bce8b7818f,1,1,1,10,,cargo test|eslint|mypy|playwright|pytest|ruff|tsc
+et0175/meal-planner,ok,as_of,8c5cc80f0d2b63431953938aebe829f1c2feef1b,1,1,1,14,,eslint|flake8|isort|jest|mypy|playwright|prettier|pytest|ruff|tsc
+factoryia/Peretantico,ok,as_of,83bc4af1cd2c5ade1746df97acd8a1626b539997,0,0,0,7,,eslint|tsc|vitest
+esphome/aioesphomeapi,ok,as_of,61f3e47d524ef42b55eba1f62b751fa4bdb1ee98,1,1,11,4,codecov|isort|mypy|pylint|pytest|ruff,codecov|flake8|isort|mypy|pre-commit|pylint|pytest|ruff
+fabioc-aloha/BrainBenchmark,ok,head,7d86868e382297ed62819f9e77f2bb355b5f9f8a,0,0,0,2,,pytest|ruff
+falk-eysen/git-review,unavailable,,,0,0,0,0,,
+facujuarez/template-harness-engineering,ok,as_of,fffa1ffb4591f8e31f2ebc03454e532bc7fae5d8,0,0,0,0,,
+fadymondy/health-debug,unavailable,,,0,0,0,0,,
+etendosoftware/schema_forge_core,ok,as_of,9f29693160dc318d3a0b4f0047bba32a86efb95b,1,1,13,18,,playwright|vitest
+evoludigit/ascfix,ok,head,ac355701a756c67f367768d3417e67eea707c48c,1,1,3,1,cargo test|clippy|rustfmt,cargo test|clippy|rustfmt
+evanhfw/dicodex,ok,as_of,66f2ac248f76c56945855ecbaef7b7975c3bef79,1,1,2,5,,eslint|jest|playwright|tsc|vitest
+finewood2008/centaurai-decision,ok,as_of,7bfb89ab531a13e5a56d3acc94c69eeb696d56e9,1,1,14,18,codecov|eslint|prettier|tsc|vitest,bun test|codecov|eslint|jest|playwright|pre-commit|prettier|tsc|vitest
+eschaar/vstack,ok,as_of,70542fa19448997c42d1fc4ce2cb5b5be7cf366e,1,1,9,3,,markdownlint|mypy|nox|pre-commit|pylint|pyright|pytest|ruff|tox
+figueroaignacio/nachui,ok,as_of,008e579f18d4f0cb791be3000ec0685b4c55d639,0,0,0,24,,eslint|jest|pre-commit|prettier|tsc|vitest
+fercracix33/poli2-clean-architecture,ok,head,4f4ac05ec1726ee43bd585fb1bc87bdf046d50f4,0,0,0,5,,eslint|jest|playwright|tsc|vitest
+figulazmi/token-monitor,ok,as_of,24efff3a0b361c2c7406af47c76dc4ebc6ee48c9,0,0,0,4,,mypy|pytest|ruff|tsc
+evengul/mc-org,ok,as_of,6aaa90e1649693749d2536adcb0a5105a5ef14e1,1,1,5,8,maven/gradle test|playwright,maven/gradle test|playwright
+firtoz/cf-multiworker-starter-kit,ok,as_of,66d32eccb46f6ac99118204d6e2edc045aa4f515,1,1,6,37,biome,biome|tsc
+fatelessdev/autonome,ok,as_of,9d688789b0cf00dc8c8c14a8de6a1ce48fc24574,0,0,0,5,,biome|tsc|vitest
+fazzilka/deploy_pp_time_traking,ok,as_of,0d2bf2e14dbe4b1bf6d9be13933cbf9196fbdd15,1,1,2,5,mypy|pytest|ruff,eslint|mypy|pre-commit|pytest|ruff|tsc
+fahad0001/opair-ai-sdlc,ok,as_of,7aea9ca3cc30408b753cfb95f4c9288324d70a8b,1,1,2,7,,playwright|tsc|vitest
+forgerperformanceco/soccer-workout,ok,as_of,6bd0fe0601d2ea1964a2e45cb99335ee6eeca95f,1,1,2,3,,maven/gradle test|playwright
+fivestones/family-organizer,ok,as_of,548c6367fb481cff135bf3af586b07762be141b4,0,0,0,10,,eslint|jest|playwright|tsc|vitest
+forgerperformanceco/golf-fitness,ok,as_of,861063706788e35ef4b0533a0ef4f4543cde0b2c,1,1,3,3,,maven/gradle test|playwright
+filimorniga-ux/farmacias-vallenar-suit,ok,head,2dbf3b42b55e16d5e953e3f361c3bea1baf34168,1,1,4,7,,eslint|maven/gradle test|playwright|tsc|vitest
+fossasia/visdom,ok,as_of,62c10ab20caf155676525f679d09256922545196,1,1,6,8,black|cypress|eslint|playwright|pytest,black|cypress|eslint|playwright|pre-commit|prettier|pytest
+fullstackhero/dotnet-starter-kit,ok,as_of,71a1c47eb8d23b10089091e582d86be0c8e9188d,1,1,4,9,dotnet test|playwright|tsc,dotnet test|eslint|playwright|tsc
+fredericvahrenhorst/share-app,ok,head,a6e1c8c55a4b6bc00714903106e5f0ec2c59a5bf,0,0,0,13,,eslint|playwright|prettier|tsc|vitest
+fo0/clawstash,ok,as_of,fb69b6feedb48ec6cd076793d026451d5dfd0d81,1,1,1,4,tsc,prettier|tsc|vitest
+forgivesam168/ai-dev-workflow,ok,as_of,a0628198c3ac338c19b428b09f0b502d9fbd57da,1,1,2,1,,pytest
+flmaximwang/Instrumental-Data-Analyzer,ok,as_of,8592d54c0e2711ab0c2f1ef4862dc3912370a983,0,0,0,1,,pytest
+frankie567/reauth,ok,as_of,48e4be64fe3bc51186de863f47c12dd2bcbd330e,1,1,3,2,codecov,codecov|pytest|ruff
+finewood2008/centaurai-station-solo,ok,as_of,6ad540d70c42df777452898d69e6882998780d97,1,1,14,18,codecov|eslint|prettier|tsc|vitest,bun test|codecov|eslint|jest|playwright|pre-commit|prettier|tsc|vitest
+finos/morphir,ok,as_of,4bd324062b1802dfc4acc7dbdedaba60d75259c1,1,1,3,9,cargo test|clippy|rustfmt,cargo test|clippy|pre-commit|rustfmt|tsc
+florianbuetow/kamino451,ok,as_of,8b7475208352de853c1bee73310e49a57d4e4b2e,0,0,0,2,,pytest
+gmusicproyect/proyectogmusic,ok,as_of,66b3e5244664d205baa5ae848615b2a6ce093444,1,1,2,2,,tsc
+godismyjudge95/devctl,ok,as_of,6b8240d77a05b49d6da130d73b1fe14bb9aa32cd,1,1,2,7,,go test|playwright|tsc
+goldeneggg/dotfiles,ok,as_of,8b3a974b2ae51372f89041dc098f4f83d82436d3,0,0,0,1,,
+giannis-vasilopoulos/greek-sports-forum,ok,as_of,ea2ed756e206ac27aeb137218a329eab16c6dea9,1,1,1,8,playwright,eslint|jest|playwright|pre-commit|prettier|tsc|vitest
+gratisCobalt/sculpt,unavailable,,,0,0,0,0,,
+guitarbeat/slavv2python,ok,as_of,d15e3a8d29d4a3284645445fcd97af5c74b8d282,1,1,2,2,mypy|pytest|ruff,flake8|isort|mypy|pre-commit|pytest|ruff
+guitarrapc/seiton,ok,as_of,f044f7c9d57e2639831fa92d3a047a2da0ad33c5,1,1,7,10,dotnet test|playwright,dotnet test|playwright
+gursheyss/styx-old,unavailable,,,0,0,0,0,,
+geoffreyfarrel/PeilarSystem,ok,as_of,33e9c3ce3ad05938c10f65adee3dcd471ab4d6e5,0,0,0,2,,maven/gradle test
+finewood2008/centaurai-team,ok,as_of,a9a9464c62247a811d9231c636a0941e0fd9ae05,1,1,14,19,codecov|eslint|prettier|tsc|vitest,bun test|codecov|eslint|jest|playwright|pre-commit|prettier|tsc|vitest
+flexprice/flexprice,ok,as_of,66c43ce3d460e7441c3007448224b8f20a1bf5de,1,1,10,7,pre-commit,go test|gofmt|mypy|pre-commit|pylint|pyright|pytest
+guruhq/guru-py-sdk,ok,as_of,54a2f493578e7dc2459e01fffbc2056970052d00,1,0,1,2,mypy|pytest|ruff,black|flake8|isort|mypy|pytest|ruff
+hanzoai/esign,unavailable,,,0,0,0,0,,
+harryeslick/pyTemplate,ok,head_fallback,6670f07f3547a480d8099ed0fefd60a9a7097b04,1,1,1,3,,black|flake8|isort|pre-commit|pytest|ruff
+harshana-ukhsa/govask,ok,as_of,2bfc4069ecde6ecb0359f62076bfed762a1b5ff0,0,0,0,0,,
+georchestra/datafeeder,ok,as_of,1e163e68ace6204403b000c14e26d1e0d9da8a49,1,1,4,9,codecov|cypress|pytest,codecov|cypress|eslint|prettier|pyright|pytest|ruff|tsc|vitest
+henriquescastilho/my-claude,ok,as_of,7925716f065257435fdb12e97f7e52842147d5ad,0,0,0,1,,
+henryalouf/ruflow,ok,as_of,568d7a50cacc9897b4c236bf49a103cbb3406ea9,1,1,6,24,eslint|jest,bun test|eslint|flake8|isort|jest|mypy|nox|pre-commit|prettier|pytest|ruff|tox|tsc|vitest
+hefarica/arbitragex-v2,ok,as_of,374facc4d80e7c10bdb49690057d8388a4b66b81,1,1,42,33,cargo test|clippy|playwright|rustfmt|tsc|vitest,cargo test|clippy|eslint|playwright|rustfmt|tsc|vitest
+everruns/everruns,ok,as_of,db2d944c8e114bc4f37968b1803617d0ca961aba,1,1,16,50,cargo test|clippy|playwright|rustfmt,cargo test|clippy|jest|playwright|rustfmt|tsc
+gabrielmoreira/agent-skills-mirror,ok,as_of,aed10e75edfab9e14924475338097b3e71664ea6,1,1,2,1,,deno test
+ggbsnowbird/24h-nurburgring-m240i,unavailable,,,0,0,0,0,,
+gaebalai/claude-code-kit-ko,ok,head,161809822684225570fc6056f9bf17bb98ce5abd,0,0,0,0,,
+hirokazu-kobayashi-koba-hiro/idp-server,ok,as_of,590d50cd668b881e84b8500b0725cb1f9f524a77,1,1,6,35,maven/gradle test,eslint|jest|maven/gradle test|prettier|tsc
+hiraaaken/cha-chat,ok,head,71f0a84bb50547be270491eed813e951de803bb5,0,0,0,10,,biome|jest|tsc|vitest
+hoangbui6924/dkt1,ok,as_of,238c7bc8f08b54e6e0e35a18f57f05ee5efb59f7,1,1,1,3,tsc,eslint|tsc
+him55710-sudo/uni-foli,unavailable,,,0,0,0,0,,
+hironow/cyber,ok,as_of,813aca4f29d3877ecafd1cffb9d38141662fd3d8,0,0,0,0,,
+hw-native-sys/pypto,ok,as_of,8ee53faa1ac96f856b03ee094d1ba6345e12ba77,1,1,3,2,pre-commit|pytest,flake8|isort|markdownlint|pre-commit|pylint|pyright|pytest|ruff
+h-4vok/diagram-tours,ok,as_of,e5a26a285dc1a64bc77cd67ec213b84caa338dc4,1,1,1,18,playwright,eslint|playwright|tsc|vitest
+github/gh-aw,ok,as_of,f2bff5d554593da959dfba86c5bce06ff7703dce,1,1,654,11,cargo test|clippy|codecov|cypress|eslint|go test|gofmt|golangci-lint|jest|markdownlint|playwright|pre-commit|prettier|pytest|shellcheck|vitest,cargo test|clippy|codecov|cypress|eslint|go test|gofmt|golangci-lint|jest|markdownlint|playwright|pre-commit|prettier|pytest|shellcheck|tsc|vitest
+hieuhieu123/fullstackheroclient,ok,as_of,90fee94449eb56228349721498a4a6d1c51227f3,1,1,4,9,dotnet test|playwright|tsc,dotnet test|eslint|playwright|tsc
+iagokonopka/postoinsight,unavailable,,,0,0,0,0,,
+ibragimov-oasis/name-navigator,ok,as_of,e74ebb4a85a0c6146735ee8f69f76b51a8902b51,0,0,0,7,,eslint|jest|tsc|vitest
+ibragimov-oasis/oasis-languages-jp,ok,as_of,36f87a34072a3c2d35533a009bc5d41567fc6f94,0,0,0,0,,
+hxiaodon/ai-broker,ok,as_of,d66f7494f1ab157278be8936e48e97896310ed72,0,0,0,3,,go test|gofmt|golangci-lint
+ihmorol/unsw-nb15-handling-binary-multiclass-ids,unavailable,,,0,0,0,0,,
+iDako7/Smart_Grocery_Agent,ok,as_of,029c615f984194aa1eb93da7e1dae45f3aac34bb,1,1,4,8,playwright|pytest|ruff|tsc,eslint|jest|playwright|pytest|ruff|tsc|vitest
+graphrefly/graphrefly-ts,ok,as_of,665d893bc53d6af507c28a06c3bfea161ce2a166,1,1,3,24,,biome|tsc|vitest
+igdev116/match-sub,ok,as_of,715a3323f31dd29a7b939a903d2fd1641fba63f0,1,1,1,2,,tsc
+hnabyz-bot/fpga-work,ok,head,670e83c79d89c75adb0408e8f89406eec9680362,0,0,0,0,,
+huydepzai121/skill,ok,head,a9b43a2eee9bb9a3f66034bbf0d62c3272db5914,0,0,0,0,,
+intartif/demos-agent-skills,ok,head,1d4658c52b817fe88509f63dcb11cb4aa1bbf0bf,1,1,10,0,codecov|cypress|eslint|maven/gradle test|playwright,codecov|cypress|eslint|maven/gradle test|playwright
+involvex/syncstuff,ok,as_of,c6d8d9f4f1ae6d77de94c50d2d0d3d27a6c7edc9,1,1,2,23,,biome|cypress|eslint|prettier|tsc
+involvex/youtube-music-cli,ok,as_of,4aa17d3dbd3f77b72cff8fa8d8da240e3ab0cf4e,1,1,4,7,,eslint|prettier|tsc
+isaackehle/document-translator-service,ok,as_of,b140159d729cf5ffaefdbfccf9ea473d0388b90b,1,1,2,5,codecov|pre-commit|pytest|ruff,codecov|isort|pre-commit|pyright|pytest|ruff|tox
+ishkamiel/ishlib,ok,as_of,e704a8b932c68e35f1ec779c166217f699e0fc90,1,1,4,4,pre-commit|pytest|shellcheck,markdownlint|mypy|pre-commit|pytest|ruff|shellcheck
+issdandavis/SCBE-AETHERMOORE,ok,as_of,8c61f312e2bb72f08c63ad16ea15117eb62d0859,1,1,88,55,black|codecov|eslint|flake8|maven/gradle test|playwright|prettier|pytest|ruff|tsc|vitest,black|cargo test|codecov|eslint|flake8|jest|maven/gradle test|mypy|playwright|pre-commit|prettier|pytest|ruff|tsc|vitest
+itou-daiki/easy_stat_edu,ok,as_of,7827cb9da801863a2dfcb4e74436c112c24cd6a9,1,1,1,3,,eslint|playwright
+itsme188/vanguard-skin,ok,as_of,e73815cbc1f529dc5019406fb8df28fb864a23aa,0,0,0,8,,eslint|tsc|vitest
+ivanmkc/kidsgame,ok,as_of,23c971934931fda1173fad4229ab8cf9bdca86f6,0,0,0,3,,tsc|vitest
+j-plugins/spiral-plugin,ok,as_of,92605bc10257f30c258880010a7a134051b9c8fe,1,1,3,1,codecov|maven/gradle test,codecov|maven/gradle test
+j0KZ/mcp-agents,ok,head,1d796f6ad811c32e40e8a7efec3095f83a7cdb12,1,1,7,35,codecov|tsc|vitest,codecov|eslint|jest|mocha|pre-commit|prettier|tsc|vitest
+jai3546/AI_ROCKERS,ok,as_of,090e562aa7767d3705911a70d5bf5a6b119544be,0,0,0,2,,tsc
+jammindev/house,ok,as_of,8d9b51d9ce454904fe36e2bb9d971c0460cf1b61,1,1,3,6,pytest,eslint|jest|playwright|pytest|tsc|vitest
+hyperweavers/nidhi,ok,as_of,35377f2b778747e9aaa1227bb9a29c3ae6b3bff8,1,1,2,22,codecov,codecov|cypress|eslint|jest|pre-commit|prettier|tsc
+ildunari/open-office-hybrid,ok,as_of,d454344d9b506fddf5945f9526da77a9d8ac7a08,1,1,8,21,,biome|tsc|vitest
+halojerry/pounding,ok,as_of,29c9271a59484e4696778cb80164f705245a6186,1,1,13,18,codecov|eslint|prettier|tsc|vitest,bun test|codecov|eslint|jest|playwright|pre-commit|prettier|tsc|vitest
+genlayerlabs/unhardcoded-engine,ok,as_of,74512eb180f76ba82d84f2d836ea78b19a06cadd,0,0,0,0,,
+jg-chalk-io/Nora-LiveKit,unavailable,,,0,0,0,0,,
+ihsen-z/transporti-v1,ok,as_of,8f652cc2f0d5b1e4e0ff5d0cf9b59326de125d98,1,1,3,6,eslint|prettier,eslint|prettier|tsc
+hajimism/app-tour,ok,as_of,4d08e5d91f415883e6b7f29e468b91ad315e4c64,1,1,1,6,,biome|tsc|vitest
+inspedralbes/prj-entrades-bielDom-nguez-2DAW,ok,as_of,4365704eee29c219cee06b4b230f8dfedf3f9dcc,1,1,3,5,cypress|phpunit,cypress|phpunit
+hushh-labs/hushh-research,ok,as_of,dce102a3e55704f2ac3b9d639b56316ac5fa492c,1,1,8,9,swift test,eslint|flake8|isort|jest|maven/gradle test|mypy|playwright|pytest|ruff|swift test|tsc|vitest
+incubusk104-png/Filnevo,ok,as_of,d021ba9952a443f2b410a66b54170b9cc979c335,1,1,1,4,,eslint|jest|tsc
+jayhawkrules/Teleprompter,unavailable,,,0,0,0,0,,
+junjuny0227/waitkit,ok,as_of,27481480b533d005186d0febc9e1ba3524d5b02c,0,0,0,23,,eslint|prettier|tsc|vitest
+horrorbringer/kimmex,ok,as_of,a3fa483eacb310478940e8ce878801e475f31256,1,1,1,3,,phpunit
+jyablonski/lotus,ok,as_of,76577da3ccaa4a206752c7106a525057d40039f9,1,1,13,14,codecov|go test|gofmt|golangci-lint|playwright|pytest|ruff,codecov|eslint|flake8|go test|gofmt|golangci-lint|isort|jest|playwright|pre-commit|prettier|pytest|ruff|shellcheck|tsc
+imranstein/ValuAdis,ok,as_of,ccd75ba5e8c4caafd5f2558cb6d43d019e0a3299,1,1,6,12,black|codecov|flake8|isort|playwright|pytest,black|codecov|eslint|flake8|isort|maven/gradle test|playwright|pre-commit|pytest|tsc|vitest
+jguevarav6/Detector-de-Posibles-Fraudes-en-Siniestros-usando-Inteligencia-Artificial,ok,as_of,61448193a23141d7f9f1f10b76211a6f78b28859,0,0,0,1,,pytest
+joaooliveiradev/dotfiles,ok,as_of,d9095d009aa1f9abd0eb24886d2a8e9a1aa4df79,0,0,0,0,,
+juspay/kolu,ok,as_of,72c45ffe6387e8da7143cb16c1fa3ce33d7dc4ee,1,1,2,94,,biome|playwright|prettier|tsc|vitest
+kabaka/spc-player,ok,head,1026311d185ae1162d8fe5e1c615a680ccae31f1,1,1,1,11,playwright,cargo test|eslint|jest|playwright|pre-commit|prettier|tsc|vitest
+kamalsroor1/nest-scaffolding-crud-manager,ok,as_of,f19af1df34dcde5c5f2b58996d47a688481d7dc0,0,0,0,7,,eslint|jest|prettier|tsc
+junseok0913/US-Market-Close-AI-Brief,ok,as_of,9d41c43910dfa067976d58a4380e148cf083d59b,1,1,2,4,playwright,eslint|playwright|tsc
+kfolkes/legacy-app-modernization-db-transform,ok,as_of,f56dce3780a4f73a0d7fa1e14ce355386e81ae52,1,1,1,5,maven/gradle test,maven/gradle test|pytest
+keturk/datrix,unavailable,,,0,0,0,0,,
+khaledbk/e-learning-prompt-sys,unavailable,,,0,0,0,0,,
+jflamy/owlcms4,ok,as_of,cca59bd9ce370afe3daf1b4fd55865c73110d617,1,1,1,8,,maven/gradle test|playwright|tsc
+jiroamato/new-repo,ok,as_of,f0ea119c10a21943a4db74ea3ddba529154c2987,1,1,7,3,codecov|mypy|pre-commit|pytest|ruff,codecov|mypy|pre-commit|pytest|ruff
+jaykumarpatil/commerce,ok,as_of,514fc6888a5f6df9febe586c84debc9a5000f3b7,1,1,2,22,codecov|maven/gradle test,codecov|maven/gradle test|tsc
+kimkoh430/AI-SDLC-Workshop-Day1,ok,as_of,83f32297ca3bb7b35e7fc25fe9c42c5b3c92175b,0,0,0,2,,tsc
+khentmoba/Vacansee,ok,as_of,1d045e70754f693479703b5a19531b6cd37978c8,1,1,1,6,,eslint|tsc
+kingdomseed/searchlight,ok,as_of,a9846cd7a7213474d5fe7aeff2db3c2db87daec4,0,0,0,0,,
+kohebth/agent-skill-sets,ok,as_of,d3c0cda48c88b49207814668ae9f8c3fc223c86b,0,0,0,0,,
+kausthubh-coder/kriyan-web,ok,head,f1671c8081a312608d9462aca09e90a8dc54053b,0,0,0,4,,eslint|prettier|tsc
+kotlinknight/NutriSoloAndroid,ok,head,2989d3c98c28a496dbb833c089e34b03180484af,0,0,0,2,,maven/gradle test
+jzferrell26/dm-skills,unavailable,,,0,0,0,0,,
+kaoticos53/fsh2,ok,as_of,276efe24236b5f20fa814406d27e9ac47c705a29,1,1,4,9,dotnet test|playwright|tsc,dotnet test|eslint|playwright|tsc
+kmansoni/ECOMANSONI,unavailable,,,0,0,0,0,,
+kotjuz/wardrobe_helper,unavailable,,,0,0,0,0,,
+kcrlee/dots,ok,as_of,194f26235a1da20a750b75589cef503f22d48fe7,0,0,0,0,,
+kienhaminh/speed-reader,ok,head,67c9f11a2cae90bcad7e1d5d9f9e1162901a4173,0,0,0,5,,eslint|playwright|tsc|vitest
+jcdoll/agents,unavailable,,,0,0,0,0,,
+kosei-w90607/inventory-system-public,unavailable,,,0,0,0,0,,
+kjelly/hufu,ok,as_of,d032426239e7b7232a01b58c962f7a7666814a79,1,1,2,3,go test|golangci-lint,go test|gofmt|golangci-lint|pre-commit
+larsbrubaker/box2d-rust,ok,as_of,79b68b39800664c1c90a7ec08259f825d80182e4,1,1,2,4,cargo test|clippy|rustfmt,cargo test|clippy|rustfmt|tsc
+laguagu/agents-best-practices,ok,as_of,b1f2461679c0c8270da6fed12071b2e45e8c9e5b,0,0,0,0,,
+lannt-xyz/character-wiki,ok,as_of,1189c83ca8b835ea55a299eeb58bca7de27a4e2d,0,0,0,1,,pytest
+laceto/financialtools,ok,as_of,127f5f8cbbf2d89f170019d2afa20a7864481e9a,1,1,1,2,,mypy|pytest|ruff
+kbroflovski21/lumii-fieldwork,ok,as_of,0e181a1e5c41f096634807a3e47e5d25fa7a29dd,0,0,0,3,,jest|playwright|tsc|vitest
+lastcow/innozverse,ok,head,30d53538d303e29c8f1014d69c6db97aaa811372,1,1,1,15,,eslint|prettier|tsc
+kishimin-ai-create/diary,ok,as_of,d379b3832269d3dcc3da2f3d54d021938b677b16,1,1,5,9,playwright,bun test|eslint|jest|playwright|prettier|tsc|vitest
+legioncodeinc/that-git-life,ok,as_of,e157be67ba9e264036d8c70f3efbfc8e98d4abb3,0,0,0,0,,
+lazarbulatovic-ux/ai-upskilling-poc,ok,as_of,d30c0182fc25292b2b4d8d70091ca1a7c53ee739,0,0,0,0,,
+larsbrubaker/agg-gui,ok,as_of,891aa7ce31810e187962bac96b7c72224e33d380,1,1,2,10,cargo test|playwright,cargo test|playwright|tsc
+lennertvhoy/SupportPlane,ok,as_of,0ae32717a58d5cc3aea7f829498ebd1d4db567e9,1,1,6,25,eslint|playwright|tsc,eslint|playwright|prettier|tsc
+ksmuvva/Multi-Agent--Council,ok,head,bb5d1cc2aeacc9f2a6923126c9bc574840fbf690,0,0,0,2,,black|mypy|pytest|ruff
+kousaku-maron/Carbon,ok,as_of,d827b3553d594b85f5d6c5fa45921a05369abd33,1,1,1,8,,cargo test|tsc|vitest
+lane2077/claude-code-harness-zh,ok,as_of,3747f9ac8fe0c2982819af31b127ef34d88a3a07,1,1,4,7,vitest,jest|tsc|vitest
+lenell16/memoria,ok,head_fallback,48e78ac70707eb937a470b54f40e201674538be4,0,0,0,6,,eslint|prettier|tsc|vitest
+leaner-co-jp/leaner-waigaya,ok,as_of,567c738dd2cd887d9e6d03880e5dd40cd211b201,1,1,1,3,,cargo test|tsc
+lexand-dev/knowledge-base,ok,as_of,81f2388161db631f1b94acfbaf6dc5125640c8bc,0,0,0,4,,eslint|tsc|vitest
+larsbrubaker/clipper2-rust,ok,as_of,64a9583e1b4872cbe945e80c5e7486639a78f578,1,1,1,5,,cargo test|tsc
+laurigates/scansift,ok,as_of,bb0f1303cff23a20a21278562a6b96e65c9ce36d,1,1,8,7,codecov|markdownlint,biome|bun test|codecov|eslint|markdownlint|playwright|pre-commit|prettier|tsc|vitest
+lilianreis/diario_de_receitas,ok,as_of,3441606516df81fc621d976b5a65e046f12f8a3b,0,0,0,2,,maven/gradle test
+legioncodeinc/the-apiary,unavailable,,,0,0,0,0,,
+leafcoder/litefs,ok,as_of,97d543e75bff9deeddb20f3ed0aa0e418763abf2,1,1,1,5,pytest,black|isort|mypy|pytest|ruff|tox
+laceto/rss_feed,ok,as_of,27b67d70aca04e3a85fabef12cbfe883cd0aa2d9,1,1,5,4,,black|mypy|pytest|ruff
+loft-lang/loft,ok,as_of,53d1e07fabd00d9ba30206c83636f6dabcb02332,1,1,15,9,cargo test|clippy|rustfmt,cargo test|clippy|rustfmt|tsc
+linagora/twake-on-matrix,ok,as_of,e8a3817dcc0ead0a4defd15603a6a04463f6f069,1,1,9,3,playwright|shellcheck,maven/gradle test|playwright|shellcheck
+locus313/WoW-3.3.5a-Addons,ok,as_of,37761e67d63508e81d9971614ade60f0a3a0fb63,1,1,2,0,,
+louisburroughs/durion,unavailable,,,0,0,0,0,,
+loupblanc548/D-les-bot-bot,unavailable,,,0,0,0,0,,
+li-lance/android-seraphim-framework,ok,as_of,ccd37f1965363f4e63ab0d89194b902548bb635a,0,0,0,12,,maven/gradle test
+lukeorellana/loop-engineering,ok,as_of,c7540c891f0cacf982d1d85c42a3a72cb676743f,1,1,1,12,,eslint|prettier|tsc|vitest
+lsh1215/peak-booking-system,ok,as_of,cc8fbb48522fbc3e9ff6813ce2c168707d958bee,0,0,0,1,,maven/gradle test
+loonghao/vx,ok,as_of,6eaae3a140050f2df409e623074a150ab6dd47e6,1,1,18,35,cargo test|clippy|codecov|pre-commit|ruff|rustfmt,cargo test|clippy|codecov|pre-commit|prettier|ruff|rustfmt
+lzs20030114-wq/toefl_writing,unavailable,,,0,0,0,0,,
+lsh1215/sysdesign-challenges,ok,as_of,76ba43e4dfb7848cb2ed472abcdc969946ffffcd,0,0,0,2,,maven/gradle test
+lightfastai/lightfast,unavailable,,,0,0,0,0,,
+madarasz/always-be-running,ok,as_of,afb6f1b4e0dde6407a01e0aa55d1940bf07ba799,1,1,1,4,playwright,playwright|vitest
+lukeshay/astro-aws,ok,as_of,8bf1a8d238897d70360a0453f2c3ba2cfed0edb1,1,1,8,18,,eslint|prettier|tsc|vitest
+magicappdev/magicappdev,ok,as_of,045063eb6e051f277fd3ce7a1a175b60c55850a9,1,1,4,33,,cypress|eslint|playwright|pre-commit|prettier|tsc|vitest
+marketingLendario/cohort-de-marketing,ok,as_of,9128da67e74036a8b6b510d5010fc09238dcaaeb,0,0,0,2,,playwright
+lizi-Margin/bvr_sim,ok,as_of,7f9a98d0a45dc4feb49a572da77d9d2a2d47a98f,1,1,1,3,,tsc
+malkKhalid/cloud-restaurants-3d,ok,as_of,54c6c65e9053937e8dc3cc934fea0108ba837beb,0,0,0,2,,eslint|tsc
+mahmoudtarak51-cpu/Gold,ok,as_of,811418016a8010c7938c640bd16ef4ed828f1e36,0,0,0,6,,eslint|jest|playwright|prettier|tsc|vitest
+locus313/github-api-scripts,ok,as_of,942ccdb244da7392ca0f47a9a49120864c865f0e,1,1,4,0,shellcheck,shellcheck
+marco-souza/skills,ok,as_of,82ce533a57c3e0b965edee1cd9245cecb606a763,1,1,2,3,go test|golangci-lint,go test|golangci-lint|tsc
+lzx0122/PingPal,ok,as_of,d58443e9837bdd984afc3b8cfcf1cc6986c34d65,0,0,0,10,,cargo test|tsc|vitest
+makrozai/nayra-ui,ok,as_of,2c08ae6e3085195d8928db51b097f09fd8595c93,1,1,7,7,playwright|tsc,eslint|jest|playwright|tsc|vitest
+magicant/yash-rs,ok,as_of,f28380fc47bbb6058c5e05b95b204bb7517f4a62,1,1,3,11,cargo test|clippy|rustfmt,cargo test|clippy|rustfmt
+matteocervelli/llms,ok,as_of,1e1f2089eb06a7934b0fb75ae2e39f481a19ce73,0,0,0,1,,black|flake8|mypy|pytest
+matthewharwood/dean-stack,ok,as_of,e0faa346a9be18bc1c30560b0fcabe313a049f7e,1,1,5,17,biome|eslint|playwright,biome|bun test|eslint|playwright|tsc
+marcanthonyrosa/saucestack,ok,as_of,36f26d2d54fcff42ca3fa81d6729e194f5f48c49,0,0,0,0,,
+martinvveselinov/godsfavouriteson.github.io,ok,as_of,19b7e0e04e10d7bb80486e3a8d8224fedb81dd4e,0,0,0,0,,
+manaskumarbehera/CurrentWeek,ok,as_of,928f152fa5b4da33926d7f1a20e34488ca882016,1,1,2,5,,eslint|jest|pre-commit|prettier
+mattgierhart/PRD-driven-context-engineering,ok,as_of,b12f6f4b0f50f6d7c368cfc2d5669392d187f2bd,1,1,3,0,pytest,pytest
+megawesley2015-lang/Sos-Pet,ok,as_of,418c0ec4c2e8596d4b72369a140ec2a694c275ff,1,1,1,4,eslint|tsc|vitest,eslint|playwright|tsc|vitest
+masakinakai3/Manage,ok,as_of,da9e510677ac2fab524aee1a95710539a8891a89,1,1,1,1,pytest,pytest|vitest
+mehedihasan2810/leafcue,ok,as_of,e985abd64f408d5436ffa549fc9d99c9abde8764,0,0,0,14,,biome|tsc
+mhuseynli/nuxt4-todo,ok,as_of,e87713cb2419c42137a2b5d7c30f99c04ffa7799,1,1,1,7,playwright|vitest,eslint|playwright|prettier|tsc|vitest
+matlockx/copilot-accountant,ok,as_of,2d417d7d061f236cbca4217c530884a0a1174238,0,0,0,0,,
+martinsson/checkin-automation-agent-first,unavailable,,,0,0,0,0,,
+mahata/mlack,ok,as_of,68c3c82daf3e801a606b1ba27466501d0538e718,1,1,9,12,maven/gradle test|playwright|shellcheck|vitest,biome|cypress|eslint|jest|maven/gradle test|playwright|prettier|shellcheck|swift test|tsc|vitest
+mikall/FactoryX,ok,head,d4ff216b3bae85b1cd0214e73d817d1910737a74,0,0,0,0,,
+milanhorvatovic/skill-system-foundry,ok,as_of,22be7f2a2db9106a3318ba457df84db67b027686,1,1,17,1,shellcheck|unittest,shellcheck|unittest
+maximoseo/webs-html-improvements-files,unavailable,,,0,0,0,0,,
+martinsson/checkin-automation,ok,head_fallback,56b54933723421659a574abbe059db8515bb306f,1,1,1,1,,pytest
+mindspore-ai/mindspore-lite,ok,as_of,fa1d1711e389b70ede1d578488aef48b76dd54a7,0,0,0,2,,maven/gradle test
+matheusrf96/agentspec,ok,as_of,5201d34408e4738d71d27bf626a9270ee2ab6764,1,1,2,2,flake8|pyright|pytest|ruff,flake8|pre-commit|pyright|pytest|ruff
+matthewharwood/mind-palace,ok,as_of,91c4c9e6207f7001c585fbb7cb0949dc943ec110,1,1,2,22,playwright,biome|bun test|eslint|playwright|tsc
+mckalexee/ruby-slippers,ok,head,4daad7e6bbf6bb777953ebac0460a03332dcc1be,1,1,1,0,,
+modfolio/modfolio-axiom,ok,as_of,bcc07c897bc79be76917b54b0aa93678739d2042,0,0,0,6,,biome|bun test|tsc
+modfolio/modfolio-studio,ok,as_of,65a826cc0510f2935c17bf613a445b1363666713,0,0,0,6,,biome|tsc
+mmtftr/bakathon,ok,head,13b3a4c3d40f7fd57daa1481b0da537cb203b7cc,0,0,0,4,,eslint|tsc
+mica-agent/mica-solar-system,ok,as_of,8de967be3ad6aef4ad6c43b323b2686431ebadab,0,0,0,0,,
+miptah21/skills,ok,as_of,5477f38e30141369c183cb4009ca6e5eebfffd24,0,0,0,1,,playwright
+minh2004pd/chatbotfullpipeline,ok,as_of,33698e01d5db5af1581fd9f3505fff34a16253c6,1,1,2,5,eslint|pytest|ruff|tsc,eslint|pytest|ruff|tsc
+meghal86/stacksignal,ok,as_of,54afe4b75ed2eb8f0feabb2f5b57dfa4bcbb3c44,0,0,0,4,,eslint|jest|tsc
+mokhtari-ak/KhaNeSystems,ok,as_of,4c8c623cb517ff1bf69e25c42819b155e47cd20a,0,0,0,1,,
+monotio/spa-vue-template,ok,as_of,7c2780d504807ecdccea61f6517b10ea00952899,1,1,8,7,dotnet test,dotnet test|eslint|prettier|tsc|vitest
+modfolio/modfolio-ls,ok,as_of,28af747b6aac8e28252dddd1dd8cb879054734d9,0,0,0,7,,biome|tsc
+mmeister86/StackDex,ok,as_of,0cc995d7a25c738d386b4595d5d195af41004b98,0,0,0,3,,tsc|vitest
+mthangtr/groaly,unavailable,,,0,0,0,0,,
+modfolio/modfolio-works,ok,as_of,556a38060087635012724664ac632c1b9d2a2dc5,0,0,0,6,,biome|tsc
+mlaplante/styleguide,ok,as_of,e4ebdd612ba3e995781b046a84d6e97826040dd3,1,1,1,3,,prettier|tsc
+mrgoonie/xxxnaper,ok,head,a4d5bbf69822f2e377a22fbcfcd1138ce985bd2e,0,0,0,4,,playwright|prettier|tsc|vitest
+n3r/orbix,ok,as_of,6f15d0e49adcc581a62c20d489db6063968fcf29,1,1,1,15,playwright,eslint|jest|playwright|prettier|tsc|vitest
+nashgao/mqtt-client,ok,head_fallback,07cc228ed760258a9fa56567c09a2ad9f343cc22,1,1,8,2,phpunit,phpunit
+moghazy17/livekit-cafex,ok,as_of,d3e766f4476f356ee73ceacbc12e961ace4d758a,0,0,0,1,,
+n-ima/gas-webapp-dev-harness,unavailable,,,0,0,0,0,,
+moughamir/justwaitit-review,ok,as_of,ba663a1b4060f0c802c498fca8f7aa9ef318cf5c,0,0,0,8,,eslint|jest|playwright|pre-commit|prettier|tsc|vitest
+navikt/paw-rust-monorepo,ok,as_of,629484ae8280f749c1e35a5a3a2fff2ceae53536,1,1,5,39,cargo test,cargo test|clippy|rustfmt
+nalthoff/spec-kit-prep-specify,ok,as_of,778c27dba74bf9ab689d629900a18aac959fe2c8,0,0,0,0,,
+mitchlabeetch/Largarda,unavailable,,,0,0,0,0,,
+ms-moar/ccc-media,ok,as_of,e84643f4a34ba37607ed1a596c965dc50725a4b4,0,0,0,0,,
+muralitharan805/civicpath-backend,unavailable,,,0,0,0,0,,
+moistwet/fashionmaxxin,ok,as_of,63c1a253ce1d87fab84701a1b553a6823cb00e8a,1,1,2,4,,black|isort|mypy|pre-commit|pytest|rspec|rubocop|ruff
+mwathiben/PropManager,ok,as_of,cd931667747cd086b49d449092d16a23a29727ab,1,1,3,7,eslint|phpunit|playwright,eslint|phpunit|playwright|pre-commit|tsc
+netflyapp/youtube-music-cli,ok,as_of,77672fbd78c13f73fedebd3bd258b91e62f01728,1,1,4,7,,eslint|prettier|tsc
+navikt/tilleggsstonader-sak,ok,as_of,eed487e61022fe1af7a10a811e1a96ac6e46bef3,1,1,11,1,,maven/gradle test
+newsworled17-dev/landing-estate,ok,as_of,d2b6612b697ec39174a1e65258fa889806f3ed28,0,0,0,0,,
+naoki1213mj/travel-marketing-ai,ok,as_of,82c74e426a391d7fe477994d14e08d04a0039084,1,1,3,6,pytest|ruff|tsc,eslint|jest|pytest|ruff|tsc|vitest
+netprtony/KoyaOracle,ok,head,7388d6b4ee8b9a894004dc085f557672a4ff4d16,0,0,0,3,,jest|tsc
+nekomangaorg/Neko,ok,as_of,5110290e5638397d504c06092904ec4fed8c2c8b,1,1,5,6,,maven/gradle test|pre-commit
+navikt/tilleggsstonader-kontrakter,ok,as_of,26ba05e62e71728c5cc225329b67cb8f3de66c24,1,1,4,3,,maven/gradle test
+nghlong3004/iom,ok,as_of,a8844880419ca445da027e11f7dfe5e1373745ce,0,0,0,1,,maven/gradle test
+nikrich/aoe2-age-up,ok,as_of,b15c1473603a892d42a103373ada0ab0be77058a,1,1,1,6,,cargo test|eslint|tsc
+navikt/helse-spleis,ok,as_of,8dc4539cde71b94574985a97e57e14a28cd25aa9,1,1,10,19,maven/gradle test,maven/gradle test
+navikt/watson-sak-frontend,ok,as_of,b51293166407255a0b803304490a8168cf9eaed4,1,1,8,4,playwright,playwright|tsc|vitest
+navikt/sosialhjelp-innsyn-api,ok,as_of,af004882e0ef2e84f0c59e18ac1cdd8e4ab7e7b9,1,1,6,1,,maven/gradle test
+nhattran998/personal-athlete-agent,ok,as_of,ca4ede3d7c73a9333504ddab2b348d29e880460c,0,0,0,14,,tsc
+nick4man/victory,ok,as_of,988547b1b3777c977ccd921858d2205f1401ce28,1,1,1,5,rubocop,playwright|rspec|rubocop
+nkittur/traveloptimizer,ok,as_of,b33a01ca0a0cb05bec89f89fbb5e7ccbba2832f0,0,0,0,6,,biome|eslint|playwright
+ogiboy/agentic-trader,ok,as_of,e6737f2c43f8dab6fc2929a82d2e57192ac83438,1,1,7,13,pyright|pytest|ruff,eslint|isort|mypy|playwright|prettier|pyright|pytest|ruff|tsc|vitest
+nccasia/bwl-v2,ok,as_of,1f267d020da39a023531b7640fa991376edc4dd8,0,0,0,15,,eslint|jest|pre-commit|prettier|tsc|vitest
+ogc-maps/storybook-components,ok,as_of,d5563738c0dab22480061ca5d8eca21c6f198089,1,1,8,14,vitest,tsc|vitest
+mjmmattoni98/soundweave,ok,head,cf92a6bef9cd3e1a29798ed7d13f3e31e6f2f13e,0,0,0,6,,eslint|playwright|prettier|tsc|vitest
+ogiboy/portfolio-app,ok,as_of,1d4a0c7451df787e7fc05536e909c68bc75778f9,1,1,1,7,playwright,eslint|jest|playwright|prettier|tsc|vitest
+netprtony/web-7nhan-cooking,ok,head_fallback,0da398850582360f4028aa2b8845589e61a8414d,0,0,0,3,,eslint|tsc
+nicolas2601/omnicoder,ok,as_of,5027787973b3ba8ee56762d9194cfefbab40289a,1,1,4,40,,bun test|eslint|mocha|playwright|prettier|tsc|vitest
+niltsiar/kotlin_multiplatform_pokedex,ok,head,925c32029b1bae56892db4abedd0295ee57f6126,0,0,0,12,,maven/gradle test
+omnigent-ai/omnigent,ok,as_of,4c891613b3f9801410b5d71e189ce4bde378010d,1,1,69,14,mypy|playwright|pre-commit|pytest|ruff|shellcheck|vitest,cargo test|flake8|isort|jest|maven/gradle test|mypy|playwright|pre-commit|prettier|pytest|ruff|shellcheck|tsc|vitest
+norvik-intelligence/Norvik,ok,as_of,037875fefced1679a2b44fe908f82be96c3cbd03,0,0,0,4,,eslint|tsc
+open-ortho/lectures,ok,as_of,5cbeb94468dceb84f17bb5250406b21b4d04f9da,0,0,0,2,,
+oiagorodrigues/qcontabil,ok,as_of,82e88ce1e0ad40e6a50de7f130fbc258d1e2faea,1,1,2,11,,eslint|prettier|tsc|vitest
+openedx/edx-enterprise,ok,as_of,8ed796e7fafd486f888c015b11b12e85f4ac0537,1,1,10,6,codecov|tox,codecov|flake8|isort|pylint|pytest|tox
+ollieb89/viflo,ok,head,cf6867fa6d19402a42a66836d8e511f0fc0cdedd,1,1,4,10,pytest|vitest,pre-commit|prettier|pytest|tsc|vitest
+openhive-network/denser,ok,as_of,1f18ccb636b55b09bf6b2eb60a79770b06bcc8b9,1,0,1,34,playwright,eslint|mocha|playwright|prettier|tsc
+openzigs/openzigs-social,unavailable,,,0,0,0,0,,
+njculpin/BudgetZero,unavailable,,,0,0,0,0,,
+ooneex/skeleton-spa,unavailable,,,0,0,0,0,,
+opsmill/infrahub-sdk-python,ok,as_of,432a99d31e8bd21b4af71f20127b1db58e8f1eb1,1,1,9,5,codecov|mypy|pytest|ruff|vitest,black|codecov|flake8|isort|markdownlint|mypy|pre-commit|pytest|ruff|tox|tsc|vitest
+olaafrossi/FoamPilot,ok,as_of,7a7a533b734868f3a098dbbd009eb9748986fc34,1,1,2,3,,jest|tsc|vitest
+nhahoang1909/MarketNest,ok,as_of,c7b2a03beb6395fb75c0e94d896ba4100a2c9c3d,1,1,2,19,dotnet test,dotnet test|pre-commit
+olafkfreund/TFactory,ok,as_of,58a47ab0abf979c2795430b5a36163bddc25e24f,1,1,13,13,cypress|eslint|jest|mypy|playwright|pytest|ruff|vitest,cypress|eslint|flake8|isort|jest|maven/gradle test|mypy|playwright|pre-commit|pylint|pytest|ruff|tsc|vitest
+ovidiup13/dotfiles,ok,as_of,02dce898a8346d5ff585f830885a3aff790797ee,0,0,0,0,,
+orkapodavid/nextjs-fastapi-template,ok,as_of,fdd560b9640164710825ce4ff264d6da6cec16ef,1,1,3,8,codecov|pre-commit|pytest,codecov|eslint|jest|mypy|pre-commit|prettier|pytest|ruff|tsc
+omerkllm/edris-antigravity,ok,as_of,5992f0406b479f6532fb60445449e86a1d097e05,0,0,0,2,,tsc
+oysteinkrog/dotfiles,ok,as_of,014bd8f10b0b382e4e80983214ad7cd1a60e1694,0,0,0,0,,
+pavel-molyanov/molyanov-ai-dev,ok,as_of,7cf305b250100bfea005b8a45b6bbb3a3bd8bd15,0,0,0,0,,
+opendatahub-io/odh-dashboard,ok,as_of,c7924e3957a12ca5727c66c77c8f47f248c5dbc6,1,1,27,148,codecov|cypress|golangci-lint|jest,codecov|cypress|eslint|go test|gofmt|golangci-lint|jest|mocha|pre-commit|prettier|tsc
+ozkayas/jlpt-bites-ecosystem,ok,head,9e51cc50d577e7d43e60e9ac7d38aeb2c1855dd4,0,0,0,0,,
+picked-frames/react-native-soft-ui,ok,as_of,4cc5db82b304c5510e5d779cd19ac01682ccb8fa,1,1,1,6,,biome|tsc
+orkapodavid/Portfolio-Management-Tool-FastAPI-NextJS,ok,as_of,59dd6a0e1b9311e8eff9bec3d2920319932dff79,1,1,3,12,codecov|pre-commit|pytest,cargo test|codecov|eslint|jest|mypy|playwright|pre-commit|prettier|pytest|ruff|tsc
+patrikborosch/AnalyticsPlatformAgents,ok,as_of,a7858c30c34a1fe3e5f46483719cbcb613603245,1,1,1,2,,pytest
+panlam85/PAF-Atlas,ok,as_of,e89149c111baeda5c04c6f2b22705e280701b789,1,1,1,7,,tsc|vitest
+onyedikachi-david/QuickPredict,ok,as_of,50a93ad0471352a491e0704397c8b2e1882942e3,1,1,3,2,tsc,tsc
+obada-jaras/nextboost-starter,ok,head,28e780d83dabe09478dc1a829677a78277262241,0,0,0,5,,eslint|prettier|tsc
+pablolok/gnucash_dashboard_ext,ok,head,5cd014c791548486ec43ed3c3071c9e00c5a7ff9,1,1,3,10,dotnet test,dotnet test
+openzigs/openzigs,unavailable,,,0,0,0,0,,
+phel-lang/phel-pdo,ok,as_of,9368b51478f6927173038c1183a93bfe88a4b90b,1,1,1,1,phpunit,phpunit
+punkharb/autoport,unavailable,,,0,0,0,0,,
+qegj567-cloud/CSY,unavailable,,,0,0,0,0,,
+pkking/pkking.github.io,ok,as_of,dbddd758401a6df3eee4887202f746559b16514b,1,1,2,1,,
+rabbicse/go-projects,ok,as_of,c8d6797c75347d9d0eb466a11891f475dad1c818,0,0,0,6,,go test
+pWiklacz/Jadlify,ok,as_of,4925a238df9f1235b77222689128475fa3bb65a6,1,1,1,12,dotnet test,dotnet test|eslint|jest|tsc|vitest
+pnnl/adept-agentic,ok,as_of,9c603cadc3df8c98c71685829888c221a81a4932,1,1,2,16,,black|flake8|isort|mypy|playwright|pytest|ruff|tox
+pratikpakhale/convex-next-starter,ok,head,512a33e24906e1a892be078889c8d6bb0568de4d,1,1,1,4,,biome|bun test|pre-commit|tsc
+propeller-heads/tycho,ok,as_of,6e3dc1b77d0e855a9c2059c771156ee3d8666a58,1,1,14,18,cargo test|clippy|rustfmt,cargo test|clippy|pytest|rustfmt
+rafsanulhasan/HypermediaEngine,ok,as_of,00b2c68281930728ee390bb16cec32b88d2caac7,1,1,2,5,,
+qwan30/hospital-management-system-v3,ok,head,9eaec7ae99010eb9a2a5320950b0946eec955d5d,0,0,0,1,,maven/gradle test
+poitch/Ciel,ok,head,1a413d3c9d22b401ec1bf5bf838d1ec64d045e59,1,1,1,0,,
+quangle232/ai-driven-qa-framework,ok,as_of,0a8962e65cfeebf5e31d2fa84f6ec85c08a02a50,0,0,0,7,,playwright|tsc
+oornnery/site,unavailable,,,0,0,0,0,,
+raeez/calabi-yau-quantum-groups,ok,head_fallback,21c0d7defe1802fc280a6a91e67c9a8b1d229f36,0,0,0,0,,
+raylann-lopes/WizeFlowCRM-Java,ok,head,7ee265d80f3dd44a6ddbf006bedd5484ab0c2b20,0,0,0,1,,maven/gradle test
+ready2devs/spec-kit-expense-tracker,ok,as_of,810ea7a956b794aa7eeea590106ad82ed7c3f325,0,0,0,4,,eslint|tsc|vitest
+raykit-apps/raykit,ok,as_of,9d80f7f9de30fe95c6e9c0f3afc209328c61dde6,0,0,0,40,,eslint|tsc|vitest
+rcarmo/bouncer,ok,as_of,e91841d2b42edab93d8fbec1e5caceba239e0494,1,1,2,2,,go test|gofmt|golangci-lint
+renatodts/product-engineer,ok,as_of,62444c3e1f84b42fa93baeb6f7ce557859ba54b5,1,1,1,124,playwright,eslint|jest|playwright|pre-commit|prettier|tsc|vitest
+raoulTest/pr1cs,ok,head,24549af6f413e25c5935a41d8a105689396ca89f,0,0,0,8,,tsc
+ringkubd/farm-guru,ok,as_of,2555fb81cb50804644a4101072a572d90fb2cb0f,0,0,0,2,,tsc
+rikunisikawa/health-logger,unavailable,,,0,0,0,0,,
+rodrigorjsf/political-authority-highlighter,ok,as_of,41d682c4ffb1870436d601d5abae64470637408f,1,1,10,19,,eslint|jest|playwright|prettier|tsc|vitest
+romeytheAI/Ga-mg,ok,as_of,3f0f02fb84f5de11b70795eb0e7365a30a192de4,1,1,6,3,,eslint|jest|tsc|vitest
+ronjunevaldoz/graphyn-editor,ok,as_of,ad3e6d1f6468c488faf2f1d404da81bae12d9c85,1,1,4,41,maven/gradle test,maven/gradle test
+rstackjs/build-tools-performance,ok,as_of,a264269357aa8576f7c6a90402e05796b9a2cf63,1,1,1,8,,prettier|tsc
+ruah-dev/ruah-orch,ok,as_of,58c4ee5b9cd7318ada9110c620aa6607d070bd7c,1,1,4,8,biome|tsc,biome|pre-commit|tsc
+rustfs/rustfs,ok,as_of,c4c198670d7fdb2e0f38df38b6327a82424f9fe8,1,1,18,51,cargo test|clippy|pytest|rustfmt|shellcheck|tox,black|cargo test|clippy|pre-commit|pytest|rustfmt|shellcheck|tox
+rakhnianskii9/God-Godot,ok,as_of,b33856766e4f964f20faa8cbbe4daa6dc494b188,0,0,0,5,,maven/gradle test
+rvtechclub-alt/TokenCut,ok,as_of,ab68bc91455e242cc7d9332bae4d1ea7b431480d,0,0,0,2,,pytest
+rmunoz33/dnd-homebrew-frontend,ok,head,6dfbcfb9e8f78c68f028b5125cd86fa668c98d90,0,0,0,3,,eslint|tsc
+ryanmr/vela-skills,ok,head,5cb3b373eb965e0ca4e5078cf814037802705228,0,0,0,0,,
+posit-dev/shiny-issue-triage,ok,as_of,073b04e6ff41fb32df168ec936d34506b49b40f7,1,1,5,2,codecov|playwright|shellcheck,codecov|playwright|pyright|pytest|ruff|shellcheck
+rcarmo/agentbox,ok,as_of,4f4613f6768d5fe22cbdb45f3c43827205326073,1,1,2,2,,
+rjmurillo/ai-agents,ok,as_of,ef4dfc50caa0138e61902b8b72c179510bb2d716,1,1,59,5,pre-commit|pytest|ruff|shellcheck,bun test|mypy|pre-commit|pytest|ruff|shellcheck|tsc
+rabbicse/mehedi.core.sharedkernel,ok,as_of,d21e2d6fa8d7e739025a4bf2e1a05f435189cde8,1,1,1,7,dotnet test,dotnet test
+robertbruckbauer/petclinic,ok,as_of,aaa751b58a051988062967fb417d88a6c1f10b11,1,1,2,19,playwright,maven/gradle test|playwright|prettier|tsc|vitest
+rzx007/nanobot-ts,ok,head,977e1febae42abcea558da3f9b9e5f1c2e0efbec,1,1,1,26,,eslint|prettier|tsc|vitest
+robertbravery/FurryFriends,ok,as_of,fa91903d9eef6b9b10556e75a469acf86435bd79,0,0,0,13,,dotnet test
+s1rj1n/primepath,ok,as_of,3a0dde1dc1342bc451592f720a6b383aac4a06dd,1,1,1,0,,
+rafahsa/-Multimodal-Deep-Learning-Framework-for-Brain-Tumor-Prediction,ok,as_of,0ec8fe41b01b6be7c9ec978f49f4e89b4617bf7c,0,0,0,3,,eslint|tsc
+sbetav/fortnite-item-shop-scraper,unavailable,,,0,0,0,0,,
+rdjakovic/todo2,ok,head_fallback,dac78d7c7c17fa7940cc9b1068f2c50a2e3b3d4b,1,1,1,6,clippy|rustfmt,cargo test|clippy|eslint|jest|rustfmt|tsc|vitest
+schir2/arcus,ok,as_of,717e44a795fc6ebb461d714b05baf73ccbaf9c01,0,0,0,4,,playwright|tsc|vitest
+s0lci700/OVERLAYS,ok,as_of,9f4374197ec51a46b84d212b653d2719ccd4fa06,1,1,11,11,playwright,eslint|playwright|prettier|tsc|vitest
+schuttpj/next15-template-pjs,ok,head,244eefeb983ced03fb03dbc10af787291879f380,0,0,0,6,,eslint|pre-commit|prettier|tsc
+saitejreddy007/MIRA,ok,as_of,fd387041a09ca43db2f9398fd9c94bdcac7d0425,0,0,0,3,,eslint|jest|tsc|vitest
+sameer-thakkar/hackin26-next-deimos,ok,as_of,131ea7298d09f94651b3081beafe8355e01f8398,1,1,9,13,eslint,eslint|jest|pre-commit|prettier|tsc
+schutera/highfive,ok,as_of,4d503dcab30704f9951716be3a834b1edb0adbcd,1,1,1,16,playwright|pytest|ruff|vitest,black|flake8|isort|jest|playwright|pre-commit|prettier|pytest|ruff|tsc|vitest
+sidthesloth92/db-astro-suite,ok,as_of,bebc7d1981012d225d0b98057b01eadd272f817c,1,1,2,16,playwright,go test|playwright|prettier|tsc|vitest
+schuttpj/baseline-app,ok,head,721e1c856c635122ff132d821f7ca1961d041d49,0,0,0,6,,eslint|pre-commit|prettier|tsc
+scottidler/claude,ok,as_of,815f7517460eab233f2746dd68f3121dbc831d78,0,0,0,0,,
+sdk451/claude-gdrive,ok,as_of,333ed67b3435264e5961766c1682a2640d9f0d31,1,1,4,6,eslint|vitest,eslint|markdownlint|prettier|tsc|vitest
+scrumdojo/quizmaster,ok,as_of,bfe6a23070b1fc2e0e74da96789048af44dc2a4c,1,1,1,11,jest|playwright,jest|maven/gradle test|playwright|prettier|tsc|vitest
+ryan-alexander-zhang/persimmon,ok,head_fallback,f7136a4fa4a50638e03fc96d22239198e348eecf,0,0,0,5,,tsc|vitest
+rhorba/bina,ok,as_of,223ddca7bfb69894eb675c8d547b170f4c4b7b94,1,1,1,24,,biome|playwright|tsc|vitest
+saero-ai/xcaffold,ok,as_of,f1a0d0ba752cb7149bb2960d67c9d5e60ebe035a,1,1,9,3,golangci-lint,go test|gofmt|golangci-lint|pre-commit
+sjtw/tarkov-build-optimiser,ok,head,762e7e8993875772b3d065656dab7833adbefb01,1,1,1,1,go test,go test
+sskarz/nanoclawbster,ok,as_of,798fee5371feaafe2929bdaed7efb9b88a2ea45d,1,1,3,7,tsc|vitest,prettier|tsc|vitest
+stacksjs/bughq,ok,as_of,af7a81a086f28cfda09d89af4f652d4a330576ae,1,1,7,3,tsc,pre-commit|tsc
+spaarke-dev/spaarke,ok,as_of,068fffc9c1b030504a199e878e14dac52cd36b73,1,1,16,12,dotnet test|eslint|prettier|shellcheck|tsc,dotnet test|eslint|playwright|pre-commit|prettier|shellcheck|tsc
+sanghee01/no-fishing-zone,ok,head,ac3990201913ddf79f1349c501792f46a14cebc3,0,0,0,7,,cargo test|eslint|maven/gradle test|playwright|tsc
+softwarebyze/Backgammon-Mastermind,ok,as_of,6557e96a249fe7a756fedccc6f7d6b89a9ae594e,1,1,19,13,eslint|jest|prettier|tsc,eslint|jest|pre-commit|prettier|tsc
+stacksjs/ghostanalytics,ok,as_of,ba4816de7321017bb4288e0ffc0016b096e34b9a,1,1,7,3,tsc,pre-commit|tsc
+soham2008xyz/trade-tycoon,ok,as_of,7ccabfa119df1c1bfe19641ef6ed9a2fac832290,1,1,1,12,,eslint|markdownlint|pre-commit|prettier|tsc|vitest
+sahil-vasani/Redpanda-Producer-Consumer-Analysis,ok,as_of,241d90ba302e79621e29e091836f73b32d254888,0,0,0,0,,
+slysa1/codex_enhancer,ok,as_of,cf471a76166872fa67ac238bfb129138831be682,1,1,1,1,unittest,unittest
+stacksjs/status,ok,as_of,a7838b76c39c903ab26c632c39e3d6dbc397584c,1,1,6,4,tsc,pre-commit|tsc
+simodev25/KairosMesh,ok,as_of,db7cc97cd3ae6d35ed828fd650b60e376094f5f0,1,1,1,5,pytest,playwright|pytest|tsc
+shiiman/blog,ok,as_of,b5a4609bda003f4c4592383cf7a78bc1fd55d33d,1,1,1,7,,go test|gofmt|golangci-lint|pre-commit|tsc|vitest
+stacksjs/stacks,ok,as_of,f97aa62c9198b9934dc8c3708f69f7f86df59565,1,1,6,5,tsc,pre-commit|tsc
+stellar/x402-stellar,ok,as_of,cf6bdf2f9dff77c253d715978f7a60fb5993a307,1,1,3,14,,eslint|prettier|tsc|vitest
+storm-software/action-dependabot-approve,ok,as_of,04edbaa45c1e71bc57193f436391b96ae3ade6c5,1,1,9,4,,eslint|markdownlint|pre-commit|prettier|tsc
+steviem101/market-entry-secrets,unavailable,,,0,0,0,0,,
+sitaurs/pbl-ppe-detection,ok,as_of,c75da6253c483dd32413ec6ff7ff072b6ec63670,1,1,1,2,pytest,pytest|tsc
+samhmariam/caritas-agent-control-plane,ok,head,d77dcccaaa07b7b417b08553d290a7c7a424ab97,0,0,0,0,,
+storm-software/action-devenv-setup,ok,as_of,0b96d788f247da31632e68e6cf56fa1187d4aa8b,1,1,9,3,,eslint|markdownlint|pre-commit|prettier
+starforge-universe/get-latest-version,ok,as_of,0ce353d4f7e7f16c970d716eed85f560ae2ef45a,1,1,8,0,,
+starforge-universe/starforge-universe.github.io,ok,as_of,d2e00e317573776e391121f612088a663912cab0,1,1,8,5,,eslint|tsc
+starquake/topbanana,ok,as_of,9b58a8cd38ce54b870eb36723e997ffa8b178b73,1,1,3,8,golangci-lint|playwright,go test|gofmt|golangci-lint|playwright|pre-commit|tsc
+storm-software/action-notify,ok,as_of,7876cb77812df1490aa0c3ea6b4f778fcfbdcdfc,1,1,9,3,,eslint|markdownlint|pre-commit|prettier
+sungjin9288/DecisionDoc-AI,ok,as_of,520971dfc0b8397b377429a7f4d6b580d137d179,1,1,7,5,playwright|pytest|ruff,playwright|pytest|ruff
+storm-software/earthquake,unavailable,,,0,0,0,0,,
+storm-software/media-kit,ok,as_of,f9aee4040ab3482d73be35e2fa55eaf5731beed1,1,1,8,12,,eslint|jest|markdownlint|prettier|tsc
+stalwarthuang/Focusing-On-Your-Terminal,ok,as_of,e1027a696283702de032c86682a6c26710154e23,1,1,1,2,swift test,swift test|tsc
+tae0y/python-project-template,ok,as_of,b6b1bc604f047181e0985a950777ef1d05ce4fe5,0,0,0,2,,pre-commit|pyright|pytest|ruff
+tarcyoalves/sal-vita-vendas,ok,as_of,719a98a70f23142aa0b6c37141ae5c87847eb542,1,1,2,4,,tsc
+stritti/nocodb-middleware,ok,as_of,0a91165d4ec4a8d646f723ffe33d5b8cdeb08651,1,1,9,12,markdownlint|tsc,eslint|jest|markdownlint|prettier|tsc
+susomejias/rembric,ok,as_of,0ecf2ea5b717e66c1b385471c56c46cc139b6db1,1,1,3,10,shellcheck|vitest,eslint|pre-commit|prettier|shellcheck|tsc|unittest|vitest
+takuya86/slack-ai-tips-bot,ok,as_of,4420caca0f186237ee017fabc352557d0c5708b0,1,1,1,1,,
+storm-software/action-telegram-notify,ok,as_of,d8d8fa3ac06fee8611cb3ef90ee1691dceaf71aa,1,1,9,4,,eslint|markdownlint|pre-commit|prettier|tsc
+storm-software/shell-shock,ok,as_of,a6c69ec8211e244444893231fe37d7cfbe518fb1,1,1,10,70,,eslint|jest|markdownlint|pre-commit|prettier|tsc
+tfunk1030/bnredo,unavailable,,,0,0,0,0,,
+taiyi-io/whmcs,ok,as_of,d0c1cda77e5f041651bb8a368ff50dbbe76a77a6,0,0,0,0,,
+teaevoex/todo-app,ok,as_of,7cae16e1234a8dc6fa986e858e56996f6dae5f46,0,0,0,0,,
+sunLeee/optimization,ok,head,956eefa5674b90738e77426ba3cd7c991e21a0f6,0,0,0,4,,mypy|pre-commit|pytest|ruff
+tenpei-peso/Souvenir_test1,ok,as_of,f634636d8e3626bd46f446f4b39c73aab786749c,0,0,0,2,,maven/gradle test
+sshah1991/eventHubAutomation_Agentic,ok,as_of,d9ad3576866c8c7145ece8180de8b0967e3a4697,1,1,1,3,playwright,playwright|tsc
+tilework-tech/nori-luma-cli,ok,as_of,700ad646c21b0f24a567eb6531f1371eb2858736,0,0,0,3,,tsc|vitest
+themewagon/astrodeck,unavailable,,,0,0,0,0,,
+toiyeugym19-cmyk/toiyeugym,ok,head,da426c77312d9e71357ff94286401d8d6be2b5be,1,1,1,11,,eslint|jest|maven/gradle test|prettier|swift test|tsc|vitest
+thegoodparty/omni,ok,as_of,69010e63c9aca3839ccb0b08d5ab8c4b0ceb0eef,0,0,0,2,,flake8|isort|mypy|pre-commit|pytest|ruff
+susyabashti/zeroclaw,ok,as_of,1f8ab7bc2802e15233fdf666425582aad477df90,1,1,26,37,cargo test|clippy|rustfmt|tsc,cargo test|clippy|rustfmt|tsc
+tradewife/night-shift-security,ok,as_of,7720964ccb9de4ed64b06030bc90321c576d407a,0,0,0,2,,pytest
+tracer999/yd-mall,unavailable,,,0,0,0,0,,
+tarotclub/go-tpl,ok,as_of,1f9263f64c95039857106be6e19cda6628723616,0,0,0,1,,go test
+storm-software/powerlines-monorepo-template,ok,as_of,bf44c97ad8e3647af6b7b82de4a2461a1d1bdfed,1,1,10,11,,eslint|markdownlint|pre-commit|prettier|tsc|vitest
+triet4p/latent-anything,ok,as_of,dce5ceaffd6edcfa11d431168c9fcf4bb13c543e,1,1,2,2,pyright|pytest|ruff,flake8|isort|pyright|pytest|ruff
+tomcounsell/ai,ok,as_of,da1f39ce95b9f86088b51ff6143ac0def498d5ce,1,1,1,2,,mypy|pytest|ruff
+tenstorrent/tt-mlir,ok,as_of,0168f4a2b8afa3a0513365bdfbef0caebd68680e,1,1,23,5,codecov|pre-commit|pytest,black|codecov|pre-commit|pytest
+treytomes/ecma_basic,ok,as_of,4c393f76d7d2b36a8093a7daba8cd8b39f8a067b,1,1,3,5,dotnet test,dotnet test
+themmerich/tapout-ai,ok,as_of,c0fe288faa9511fc22ab7b76d01a3c413240f1e3,0,0,0,4,,eslint|maven/gradle test|prettier|tsc|vitest
+tstapler/dotfiles,ok,as_of,8fb266bf001d52b94802b2013e5a0dbeb8140ec9,1,1,2,15,mypy|pytest|ruff|shellcheck,cargo test|maven/gradle test|mypy|pytest|ruff|shellcheck
+themmerich/ai-basic,ok,as_of,05821bd7dbf4fce0a8efeecf165f1bccd45c6b56,0,0,0,6,,eslint|prettier|tsc|vitest
+sweeden-ttu/spring-2026,ok,head,a9d0e7349770d3630c7d61283ea48625ae918ae4,1,1,2,6,playwright,playwright|tsc
+tranvietanh0/PlayableWeb,ok,as_of,19d3a13f4860391a05a59c77bb0f18a3823cb108,0,0,0,5,,eslint|tsc|vitest
+twarogowski/trauma2,ok,head,cfe129f892c92a3d60ab2f447ab124c7fa779ef5,0,0,0,4,,bun test|eslint|prettier|tsc
+tkstang/open-agent-toolkit,ok,as_of,516bbab474b8345fe854508cfe0e19d04480f0a8,1,1,4,17,,markdownlint|playwright|prettier|tsc|vitest
+typster-io/typster,ok,as_of,a107a9125866678f78480c75db6776389a354943,1,1,5,4,playwright,playwright|pre-commit|tsc
+tropeks/Vitali,unavailable,,,0,0,0,0,,
+tianfh080058-gif/financial-codex-workspace,ok,as_of,1dc3dc52b8870b9bdce9ed23d4b1814ba0f6dce5,0,0,0,1,,pytest|ruff
+triet4p/arch-lens-ai,ok,as_of,63722304a94a6896122480a199420de90b7aedbf,1,1,2,7,pytest,cargo test|eslint|jest|pytest|ruff|tsc|vitest
+tristan-mcinnis/vault,unavailable,,,0,0,0,0,,
+vamseeachanta/digitalmodel,ok,head_fallback,98f21817f9d90792033c505ef8a99a9902cefa52,1,1,13,5,codecov|prettier|pytest|ruff,black|codecov|flake8|isort|mypy|pre-commit|prettier|pytest|ruff|tox
+vimeejs/vimee,ok,as_of,10740b947e37a24ed3b7aa5608bb82e4d34059ef,1,1,5,27,playwright|vitest,playwright|tsc|vitest
+tuanductran/soulmap-ai,ok,as_of,50fb3108dca464ba50a90a3e067067dc0bd8c6c3,1,1,4,2,pytest,pre-commit|pyright|pytest|ruff
+uchidayuma/sales-management-laravel-portfolio,ok,as_of,70ec33f6407855141f545b36ea9b35866f31b453,1,1,1,6,,phpunit|playwright|pre-commit
+vitorsilva/saberloop,ok,head,1918c1eb6de12c5d8e3d08c61580399950f7398d,1,1,2,9,playwright|vitest,eslint|phpunit|playwright|pre-commit|prettier|tsc|vitest
+unana5577/a-stock-monitor,ok,as_of,472a2ef9e12b057d5733690ee535d88ff164a2ba,0,0,0,3,,eslint|tsc
+vamseeachanta/workspace-hub,ok,head_fallback,c02f8e159a9e61404f400282ae464a865f8933ce,1,1,17,16,pre-commit|pytest|ruff|shellcheck,black|codecov|eslint|flake8|isort|jest|mypy|playwright|pre-commit|pytest|ruff|shellcheck|tox|tsc|vitest
+violabg/pictionary-game,ok,as_of,385257511af149d03e83bf9bdacf6d6ea9df32db,0,0,0,4,,eslint|tsc
+valginer0/PGVectorRAGIndexer,ok,as_of,c9d62da433619877e20746823a1de651c4117bd3,1,1,9,6,pytest,black|mypy|pytest|ruff
+ultimatile/dotfiles,ok,as_of,3fc16406b103e88e3b82f8a49bb3a7b1a9a61b98,0,0,0,0,,
+virgil698/Aki-Async,ok,as_of,f9d0319729443f08faa3c5de60df218f5451e193,0,0,0,2,,maven/gradle test
+whatwedo/dde,ok,as_of,ae66820a69e90a86b8b6502d5724071aadb2429a,1,1,7,5,phpunit,phpunit|tsc
+verl-project/verl-vla,ok,as_of,7557e7de3d0e48828043fe6d66a2759fb0d63570,1,1,3,5,pre-commit|pytest,flake8|isort|mypy|pre-commit|pytest|ruff
+udecode/plate,ok,as_of,765ce9607143f2a8bf00a662e7994e7de6968827,1,1,11,129,biome|eslint|playwright,biome|bun test|eslint|gofmt|jest|playwright|pre-commit|rubocop|tsc|vitest
+thuyavan00/job-agent,ok,head,59667ba539080193877b7b7add81ad0f4b542bf9,0,0,0,8,,eslint|jest|prettier|tsc
+whandzlik/PortfolioTracker,unavailable,,,0,0,0,0,,
+wegonbeok45/Fatiweb-MarketPlace,ok,as_of,85441c8145ccc1d1b0f1610009d1be83a4104716,1,1,1,5,,eslint|maven/gradle test|tsc
+weorbitant/sdd-afianza,ok,as_of,04de0cbf7d0b09ba2a0395e8f2b7aa7d0e3ceb68,0,0,0,0,,
+vincentxuu/quidproquo,ok,as_of,a58d7a62a0744b3a0d25b9e60d6f3b9eae1ec986,1,1,2,3,,playwright|pre-commit|tsc|vitest
+wisrovi/imagenesDocker,ok,as_of,c687aae2e4f5b7418dbbefa8ee1dfb64c0897797,1,1,1,13,,pylint|pytest
+wildanjr19/semar-kos-finder,ok,as_of,b148d4f69d28314f709bbb3e14d978a5634e5b32,1,1,3,6,,playwright|pytest|tsc
+whatnick/austender_analyser,ok,as_of,af6a6fa46246fbd0416091928ed1d3e948770e7b,1,1,2,3,codecov,codecov|go test
+vkinnnnn/HR-ANALYTICS,ok,as_of,c6ab25c155cf28c23ce71eda33f9b2cc3a8fa3d7,1,1,2,4,pytest,eslint|pytest|tsc
+www-e/Elostaz,ok,as_of,2c25a2ac9321db2761df815d22a952ad703ba302,0,0,0,3,,eslint|tsc
+wix/react-native-navigation,ok,as_of,c9bbcb24ddc4361fd226033fd0f9627eb6df44f2,1,1,14,19,,eslint|jest|maven/gradle test|prettier|tsc
+whiteten/BT-ADMIN-FE,unavailable,,,0,0,0,0,,
+wmitrus/nextjs-16-boilerplate,ok,as_of,8f5f18e660b6159ab91bd37f4c0b1d779d5ef27f,1,1,14,11,playwright,eslint|jest|playwright|pre-commit|prettier|tsc|vitest
+xoolix/sdd-flow,ok,as_of,e99e3337b0b59c33a13e69da037b328baf6a6f96,0,0,0,1,,jest
+yarang/chatbot_ai_assistant_v2,unavailable,,,0,0,0,0,,
+uni-dev-lab/uniplan-web,ok,as_of,ac805f6fc77d58b0dea84d1dafe01e3a1af39cd1,1,1,1,2,,prettier|tsc
+yashas-30/NYX,ok,as_of,da43c6aaa01d32b7b841e42fe0cdf3817ea2c45c,1,1,8,20,codecov|vitest,cargo test|codecov|eslint|jest|playwright|pre-commit|prettier|tsc|vitest
+webstackdev/digest-engine,ok,as_of,7f4f4e47669154b09662b699905dbf38e4b4c167,1,1,6,12,pyright,black|eslint|isort|jest|playwright|pre-commit|prettier|pylint|pyright|pytest|ruff|tsc|vitest
+yarang/Momentum,ok,head,f4a62732ac97052b33c4bb59a7532484b797e598,0,0,0,5,,eslint|jest|prettier|tsc
+workonthestreets/wolo,ok,head,87f9a0a9c6b03d9ba390e359a5aa3a2e98a0f832,0,0,0,5,,cargo test|tsc
+yafo-ai/yweb-core,ok,as_of,93654c60836d14ef160d8ceba9a1bd8b190acb7d,0,0,0,2,,flake8|isort|mypy|pytest|ruff
+yhsomani/my-ai-team,ok,as_of,740351c3387150d9125b2290c0e699a63efa368f,1,1,1,5,maven/gradle test|playwright,maven/gradle test|playwright|tsc
+yangshu2087/Codex,ok,as_of,51042143ccd3926e787387546ab3088b2b759bec,0,0,0,0,,
+younwony/TIL,ok,as_of,8193780516d0ef2dbae3de77eba4aee07456f830,0,0,0,1,,maven/gradle test
+yanacuti1121/Yana-AI,ok,as_of,9b7c08ea6292a047a308fba4b13a46d82e5df743,1,1,7,12,cargo test|pytest,cargo test|pytest|tsc
+yasudaProduct/chord-chart,ok,as_of,57b90eea49c35895666324b8689d2952463b3a28,1,1,2,12,playwright,eslint|playwright|prettier|tsc|vitest
+yusei531642/vibe-editor,ok,as_of,4dd95b7bbe8961b467c7605cc79d4ddd49eb20e4,1,1,2,9,cargo test|clippy|eslint|vitest,cargo test|clippy|eslint|jest|tsc|vitest
+yankeeinlondon/rusty-biscuit,ok,as_of,d60a458931ed692fabc0d820f739fb3b5896f121,1,1,15,78,cargo test,cargo test|rustfmt
+yy757303533/webtest-mcp-server,ok,head,3a8f1a65ee23420830e7b88ec3d5505006e2738d,1,0,1,1,pytest,playwright|pytest
+yt8766/learning-agent-core,ok,as_of,2facafb21b4580645ddcb25937e6b662b768673e,1,1,2,51,eslint|prettier|vitest,eslint|pre-commit|prettier|tsc|vitest
+yeohj0710/wellnessbox,unavailable,,,0,0,0,0,,
+youssif-mohamed1/Smart-LMS-with-AI-Proctoring,ok,as_of,c206ce7f15c60acfdfcb5a283781153ddcbe3274,0,0,0,2,,tsc
+yogisyahroni/TOOLS_BI,ok,as_of,7764d2277647bf487adc6b299543707e7ddb0d83,1,1,3,10,go test|gofmt|tsc,cargo test|eslint|go test|gofmt|golangci-lint|jest|maven/gradle test|tsc|vitest
+williamisnotdefined/rubiks-cube-solver,ok,as_of,fb4caa9325c976894f600d1136f98d052cb31b06,1,1,5,17,cargo test|clippy|mypy|playwright|pytest|ruff|rustfmt,biome|cargo test|clippy|jest|mypy|playwright|pre-commit|pytest|ruff|rustfmt|tsc|vitest
+wisrovi/wpipe,ok,as_of,1a6cb35453d7fd257eea864d9c62a287c2a5c66a,1,1,8,7,black|codecov|mypy|pytest|ruff,black|codecov|eslint|flake8|isort|mypy|pre-commit|pytest|ruff|tsc
+yoyooyooo/logix,ok,as_of,fdcc8912b435ed72258c9831118b94f236c1c3a4,1,1,10,70,playwright|shellcheck|vitest,eslint|playwright|prettier|shellcheck|tsc|vitest
+zhangwenm/java-coding,ok,as_of,551f9a15c0cc3f2e93a7dd2cf7ef034ea5ed8709,1,1,1,5,,maven/gradle test
+zeroclaw-labs/zeroclaw,ok,as_of,1f8ab7bc2802e15233fdf666425582aad477df90,1,1,26,37,cargo test|clippy|rustfmt|tsc,cargo test|clippy|rustfmt|tsc
+williamvpaiva/PrismaIA,unavailable,,,0,0,0,0,,
+youssefGamalMohamed/ecommerce-spring-boot,ok,as_of,ea855ce9e1659688c9e48b62e660be2d2a646850,0,0,0,2,,maven/gradle test
+zeuikli/claude-code-workspace,ok,as_of,807b285764f9258e5313af8b072ff196e6b77f2d,1,1,2,0,markdownlint|pre-commit|shellcheck,markdownlint|pre-commit|shellcheck
+zamb124/agent-lab,ok,as_of,fd3aba575371fa9df840b5085b8883f2cd14b81a,1,1,12,7,maven/gradle test|pytest|ruff|shellcheck,maven/gradle test|playwright|pyright|pytest|ruff|shellcheck|vitest
+zakariaf/SplitFair,ok,as_of,eea8181d0c180a709e56701e9ac667aaae317e62,1,1,1,0,swift test,swift test
+zeeks024/open-agent-harness,ok,as_of,b94a475d18807cf8615e77758faa0ed21ad96391,1,1,1,3,,tsc|vitest
+zm2231/personal-os-cowork,ok,as_of,1bd8b1d006bdc4d5c317f6712a9b904f6d08bc54,0,0,0,0,,
+zeis974/TaxDOM,ok,as_of,50d8174bcca2c03c91c0b6b74bbd50462438ea6a,0,0,0,14,,biome|pre-commit|tsc
+zixuniaowu/toeicPass,ok,as_of,2742ae360f4035154c086428989836088a3397dd,1,1,3,16,,jest|playwright|tsc|vitest
+zesilee/USMP,ok,as_of,c39f3ac9f887bd78b9385a20de2ec730c4029a42,1,1,12,8,eslint|go test|gofmt|playwright|tsc|vitest,eslint|go test|gofmt|golangci-lint|playwright|pre-commit|tsc|vitest
+zbynekdrlik/restreamer,ok,as_of,6bc78c6c322e3e197eb81de9161ad934825fa36e,1,1,3,17,cargo test|clippy|playwright|rustfmt,cargo test|clippy|playwright|rustfmt

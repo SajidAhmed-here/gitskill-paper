@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy
+pyarrow
+duckdb
+statsmodels
+scikit-learn
+matplotlib
+openai>=1.0
+requests
+huggingface_hub

@@ -1,0 +1,9 @@
+platform,skills,% of CI skills
+github_actions,379,28.4
+gitlab_ci,40,3.0
+jenkins,33,2.5
+circleci,17,1.3
+azure_pipelines,11,0.8
+buildkite,2,0.2
+bitbucket,2,0.2
+travis,1,0.1

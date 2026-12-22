@@ -1,0 +1,61 @@
+item_id,set,coder,relevance,author_config,secure_pipeline,release_deploy,verify_locally,git_hooks,monitor_ci,fix_ci_failures,gates_policy,run_in_ci,defer_to_ci,restricts_agent,unclear,notes,ts
+I005d1895e813,pilot,c1,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] 'Infrastructure/CI-CD' is only a stakeholder trigger in a list. The git push / production deploy approval rule is about the agent's own actions, not CI.",2026-12-13T15:00:00.000Z
+I0166b0547399,pilot,c1,actionable,0,0,0,1,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] 'Run Full CI Workflow Locally: simulate what runs in CI' plus the health-check script taken from CI = mirror CI locally.",2026-12-13T15:00:00.000Z
+I006a7ecc6214,pilot,c1,actionable,0,0,0,0,0,0,0,0,0,0,1,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Only CI rule: pause and ask before 'modifying CI/CD pipelines' (Rule 7). That is a restriction with no category: the codebook should say whether a flag-only skill counts as actionable.",2026-12-13T15:00:00.000Z
+I010d3212aa54,pilot,c1,not_ci,0,0,0,0,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] 'Build pipeline' here is the agent's own 7-stage workflow (check, plan, execute...), not CI. False positive of the keyword screen.",2026-12-13T15:00:00.000Z
+I0000a9e8d6f0,pilot,c1,actionable,0,0,0,0,0,0,0,0,1,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Chinese skill: 'Workflow 2: CI batch export' says to install OpenSCAD in the CI script or Docker image and render every parameter combination = run the tool inside CI.",2026-12-13T15:00:00.000Z
+I00452fb6d414,pilot,c1,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Running the sibling test suite is a plain step with no link to CI or a gate; CI is only named in passing (""review, CI, and merge timing"")",2026-12-13T15:00:00.000Z
+I014e31eeae7d,pilot,c1,actionable,0,0,0,0,1,0,0,0,0,0,1,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] If the pre-commit hook fails, stop; 'Do NOT retry with --no-verify'.",2026-12-13T15:00:00.000Z
+I0119452b663a,pilot,c1,actionable,0,0,0,0,0,0,0,1,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] 'Every migration must pass CI before it is mergeable' (Up/Down cycle on a clean database) = gate. Also describes what CI must check: author_config is borderline.",2026-12-13T15:00:00.000Z
+I00e7487ba9ae,pilot,c1,actionable,0,0,0,0,1,0,0,0,0,0,1,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] 'NEVER skip hooks (--no-verify)'; if the pre-commit hook fails, fix it and make a NEW commit.",2026-12-13T15:00:00.000Z
+I011728c6b59b,pilot,c1,actionable,0,0,0,0,1,0,0,0,0,1,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] 'Let pre-commit run (ruff); re-stage if a hook auto-fixes.' After the PR: lists what CI runs (ruff, test matrix, labeller) = tells the agent what CI covers.",2026-12-13T15:00:00.000Z
+I00b4d4e6529f,pilot,c1,actionable,1,0,1,0,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Gives a full GitHub Actions 'Detection-as-Code CI/CD Pipeline' YAML with test and deploy-to-SIEM jobs; rules are 'deployed through CI/CD, never edited live'.",2026-12-13T15:00:00.000Z
+I012d4181d8dc,pilot,c1,actionable,0,0,0,0,0,0,0,0,0,1,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Fallback rule: do lightweight checks and 'note that full checks will run in CI'. 'Pipeline' elsewhere is the agent's own process.",2026-12-13T15:00:00.000Z
+I0004acc951e4,pilot,c1,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] 'With CI/CD Pipeline: automated test execution, build blocking on failures' is a bullet list with no instruction on how. Borderline gates_policy.",2026-12-13T15:00:00.000Z
+I007308c6a444,pilot,c1,actionable,0,1,0,1,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Run 'pnpm run check (lint + type-check; what CI runs)'. Scans .github/workflows and GitHub Actions security with zizmor.",2026-12-13T15:00:00.000Z
+I007d9aff6510,pilot,c1,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Japanese commit skill: the 'ci' prefix for CI/CD config changes is only a Conventional-Commits type (codebook edge case).",2026-12-13T15:00:00.000Z
+I0141cab58e8e,pilot,c1,actionable,1,0,0,0,0,0,0,0,1,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Has 'CI/CD Pipeline Script' and 'GitHub Actions Configuration' sections, an APP_ENV=ci run command and XML coverage for CI.",2026-12-13T15:00:00.000Z
+I004bf374c749,pilot,c1,actionable,0,0,0,0,0,1,0,1,0,0,1,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] 'Three gates decide what merges: ... deterministic CI'; self-merge only when local CI is green and the 'FULL GitHub CI is green first'.",2026-12-13T15:00:00.000Z
+I00dab6942bbd,pilot,c1,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] CI/CD only appears as a DevOps role responsibility in team-assembly tables and examples.",2026-12-13T15:00:00.000Z
+I000617a779b4,pilot,c1,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] 'On another machine or in CI' only gives an example environment where a path may be missing; no CI instruction.",2026-12-13T15:00:00.000Z
+I008e15ef3696,pilot,c1,actionable,1,0,0,0,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Edit .github/workflows: flutter_version MAJOR.MINOR.x, exact Dart patch, keep reusable workflow @v1, pin Flutter versions in CI.",2026-12-13T15:00:00.000Z
+I00be8ce55dec,pilot,c1,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Env vars 'set manually for CI' is just a remark.",2026-12-13T15:00:00.000Z
+I00db9a3657b0,pilot,c1,actionable,0,0,0,0,0,0,1,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Debugging skill: 'try reproducing in CI', 'check CI', and treat CI log text as untrusted diagnostic data. Borderline: CI is a diagnostic aid, not the target of the fix.",2026-12-13T15:00:00.000Z
+I01909994f28c,pilot,c1,actionable,0,0,0,1,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Run 'make fmt and make check so the CI quality gates will pass'.",2026-12-13T15:00:00.000Z
+I012931ddcf19,pilot,c1,not_ci,0,0,0,0,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] 'Pre-commit' is used as a verb ('pre-commit in writing'), not the hook tool. False positive.",2026-12-13T15:00:00.000Z
+I00daae62b995,pilot,c1,actionable,0,0,0,1,0,0,0,0,0,0,1,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Always run 'pnpm verify' before declaring done; the GitHub Action .github/workflows/claude.yml relies on it; don't open a PR until it is green. The restriction is about local checks: borderline flag.",2026-12-13T15:00:00.000Z
+I004f097cae64,pilot,c1,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] 'Test both flag states in CI' is a one-line best practice with no how. Staged deploys are not CI-run.",2026-12-13T15:00:00.000Z
+I00f87f8a3057,pilot,c1,actionable,0,0,0,0,0,1,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Bot-reviewer loop uses 'gh pr checks --watch'.",2026-12-13T15:00:00.000Z
+I004ffc1483bc,pilot,c1,actionable,0,0,0,1,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] 'CI verification: verify types, tests, lint pass before committing'.",2026-12-13T15:00:00.000Z
+I0003680ca466,pilot,c1,actionable,0,0,0,1,0,0,0,0,0,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Run the full local validation suite (shellcheck, bats, ruff, pytest, markdownlint) before pushing or opening a PR; mirrors CI.",2026-12-13T15:00:00.000Z
+I00e5fd6284ad,pilot,c1,actionable,0,0,0,0,0,0,0,0,1,0,0,0,"[pilot: drafted by Claude (AI), checked by Max; codebook v2] Runs inside the aeon.yml GitHub workflow (gh workflow run); setting the auth secret is setup = run_in_ci, not secure_pipeline",2026-12-13T15:00:00.000Z
+I005d1895e813,pilot,c2,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T12:54:52.554Z
+I0166b0547399,pilot,c2,actionable,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T12:55:23.359Z
+I006a7ecc6214,pilot,c2,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T12:55:46.091Z
+I010d3212aa54,pilot,c2,actionable,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T12:56:11.687Z
+I0000a9e8d6f0,pilot,c2,not_ci,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T12:56:19.476Z
+I00452fb6d414,pilot,c2,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T12:56:40.538Z
+I014e31eeae7d,pilot,c2,actionable,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T12:56:57.419Z
+I0119452b663a,pilot,c2,actionable,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T12:57:44.148Z
+I00e7487ba9ae,pilot,c2,not_ci,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T12:57:49.531Z
+I011728c6b59b,pilot,c2,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:24:37.628Z
+I00b4d4e6529f,pilot,c2,actionable,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:24:51.645Z
+I012d4181d8dc,pilot,c2,actionable,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:25:59.998Z
+I0004acc951e4,pilot,c2,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:26:55.652Z
+I007308c6a444,pilot,c2,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:27:48.931Z
+I007d9aff6510,pilot,c2,not_ci,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:27:57.639Z
+I0141cab58e8e,pilot,c2,not_ci,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:28:18.838Z
+I004bf374c749,pilot,c2,actionable,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:28:36.390Z
+I00dab6942bbd,pilot,c2,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:29:24.400Z
+I000617a779b4,pilot,c2,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:29:37.266Z
+I008e15ef3696,pilot,c2,actionable,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:30:08.996Z
+I00be8ce55dec,pilot,c2,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:30:19.351Z
+I00db9a3657b0,pilot,c2,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:30:25.556Z
+I01909994f28c,pilot,c2,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:30:35.200Z
+I012931ddcf19,pilot,c2,actionable,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:30:40.573Z
+I00daae62b995,pilot,c2,actionable,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:31:04.658Z
+I004f097cae64,pilot,c2,actionable,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:31:16.821Z
+I00f87f8a3057,pilot,c2,actionable,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:31:24.505Z
+I004ffc1483bc,pilot,c2,mention_only,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:31:31.758Z
+I0003680ca466,pilot,c2,not_ci,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:31:42.177Z
+I00e5fd6284ad,pilot,c2,actionable,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-15T13:31:53.044Z
